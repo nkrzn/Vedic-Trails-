@@ -1,1 +1,12 @@
-{"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}]}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/vedic-trails-homepage-v20", "destination": "/", "permanent": true },
+    { "source": "/vedic-trails-homepage(.*)", "destination": "/", "permanent": true },
+    { "source": "/vedic-trails-atlas(.*)", "destination": "/sacred-geography", "permanent": true }
+  ],
+  "headers": [
+    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+  ]
+}
