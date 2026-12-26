@@ -395,6 +395,7 @@
     width: 180px;
     height: 180px;
   }
+  .hero-brandmark { opacity: 0.12; }
   .hero-ornament-br {
     bottom: 60px;
     right: 30px;
@@ -1986,27 +1987,7 @@
   <div class="hero-bg"></div>
 
   <!-- Decorative sacred geometry ornaments -->
-  <svg class="hero-ornament hero-ornament-tl" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-    <g fill="none" stroke="#B8924A" stroke-width="0.6" opacity="0.6">
-      <circle cx="100" cy="100" r="90"/>
-      <circle cx="100" cy="100" r="70"/>
-      <circle cx="100" cy="100" r="50"/>
-      <path d="M100 10 L100 190 M10 100 L190 100"/>
-      <path d="M30 30 L170 170 M170 30 L30 170"/>
-      <g transform="translate(100, 100)">
-        <g id="petals">
-          <ellipse cx="0" cy="-60" rx="15" ry="40"/>
-        </g>
-        <use href="#petals" transform="rotate(45)"/>
-        <use href="#petals" transform="rotate(90)"/>
-        <use href="#petals" transform="rotate(135)"/>
-        <use href="#petals" transform="rotate(180)"/>
-        <use href="#petals" transform="rotate(225)"/>
-        <use href="#petals" transform="rotate(270)"/>
-        <use href="#petals" transform="rotate(315)"/>
-      </g>
-    </g>
-  </svg>
+  <img class="hero-ornament hero-ornament-tl hero-brandmark" src="/brand/vedic-trails-mark.svg" alt="" aria-hidden="true" />
 
   <svg class="hero-ornament hero-ornament-br" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
     <g fill="none" stroke="#B8924A" stroke-width="0.5" opacity="0.5">
@@ -2089,6 +2070,43 @@
           </span>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE MARK -->
+<section class="vt-mark" id="the-mark">
+  <style>
+    .vt-mark{background:var(--ivory,#FBF6EC);padding:8rem 2rem;border-top:1px solid rgba(184,146,74,.14);border-bottom:1px solid rgba(184,146,74,.14)}
+    .vt-mark-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:5rem;align-items:center}
+    .vt-mark-symbol{width:100%;max-width:320px;justify-self:center}
+    .vt-mark-eyebrow{font-family:system-ui,-apple-system,sans-serif;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:#B8924A;margin-bottom:1.4rem}
+    .vt-mark h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.1;color:#0F1F3A;margin-bottom:2rem}
+    .vt-mark h2 em{color:#B8924A;font-style:italic}
+    .vt-mark p{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;line-height:1.75;color:rgba(26,31,46,.82);margin-bottom:1.3rem}
+    .vt-mark p.vt-mark-close{font-style:italic;color:#B8924A;font-size:1.45rem;margin-top:2rem}
+    .vt-mark-sk{display:block;font-family:'Noto Serif Devanagari',serif;font-size:1.05rem;letter-spacing:.04em;text-transform:none;color:#B8924A;margin-bottom:.35rem}
+    .vt-mark-term{font-style:italic}
+    .vt-mark-dev{font-family:'Noto Serif Devanagari',serif;font-size:1.05rem;color:#B8924A}
+    .vt-mark-shloka{margin:3rem 0 0;padding-top:2rem;border-top:1px solid rgba(184,146,74,.25)}
+    .vt-mark .vt-mark-sa{font-family:'Noto Serif Devanagari',serif;font-size:1.35rem;line-height:1.7;color:#0F1F3A;margin-bottom:.5rem}
+    .vt-mark .vt-mark-en{font-style:italic;font-size:1.15rem;color:rgba(26,31,46,.7);margin-bottom:.6rem}
+    .vt-mark-shloka cite{font-family:system-ui,-apple-system,sans-serif;font-style:normal;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:#B8924A}
+    @media(max-width:820px){.vt-mark{padding:5.5rem 1.25rem}.vt-mark-inner{grid-template-columns:1fr;gap:3rem;text-align:center}.vt-mark-symbol{max-width:200px}.vt-mark p{font-size:1.15rem}}
+  </style>
+  <div class="vt-mark-inner">
+    <img class="vt-mark-symbol" src="/brand/vedic-trails-mark.svg" alt="The Vedic Trails symbol" width="320" height="320" loading="lazy" />
+    <div>
+      <div class="vt-mark-eyebrow"><span class="vt-mark-sk">प्रतीक</span>Our Symbol</div>
+      <h2>A centre, and <em>four directions.</em></h2>
+      <p>At its heart is the <em class="vt-mark-term">bindu</em> <span class="vt-mark-dev">बिन्दु</span> &mdash; the single point from which, in Indian thought, all form begins. Around it, four paths open toward the four directions, each held within a circle, the shape of wholeness.</p>
+      <p>Between them sit four quiet points: the ways a pilgrim may arrive, from the mountains of the north to the shores of the south.</p>
+      <p class="vt-mark-close">Every yatra begins at the centre &mdash; and returns to it.</p>
+      <blockquote class="vt-mark-shloka">
+        <p class="vt-mark-sa" lang="sa">पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।</p>
+        <p class="vt-mark-en">That is whole, this is whole; from the whole, the whole arises.</p>
+        <cite>Īśa Upaniṣad</cite>
+      </blockquote>
     </div>
   </div>
 </section>
