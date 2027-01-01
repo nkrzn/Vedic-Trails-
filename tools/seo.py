@@ -25,12 +25,13 @@ def page_ld(f, title, desc):
         return [ORG, {"@type": "WebSite", "@id": DOMAIN + "/#site", "url": DOMAIN + "/", "name": "Vedic Trails", "publisher": {"@id": DOMAIN + "/#org"}}]
     if f.startswith('tour-') and f[5:-5] in Y:
         y = Y[f[5:-5]]; nights, days = re.findall(r'\d+', y['duration'])
+        offer = {"offers": {"@type": "Offer", "price": y['from_price_inr'], "priceCurrency": "INR",
+                            "availability": "https://schema.org/InStock", "url": url_for(f),
+                            "description": f"From price per person, twin sharing · {y['duration']}"}} if y['from_price_inr'] else {}
         return [{"@type": "TouristTrip", "name": y['name'], "description": desc, "url": url_for(f),
                  "image": OG_IMG, "touristType": "Pilgrimage",
                  "provider": {"@id": DOMAIN + "/#org", "@type": "TravelAgency", "name": "Vedic Trails"},
-                 "offers": {"@type": "Offer", "price": y['from_price_inr'], "priceCurrency": "INR",
-                            "availability": "https://schema.org/InStock", "url": url_for(f),
-                            "description": f"From price per person, twin sharing · {y['duration']}"}},
+                 **offer},
                 {"@type": "BreadcrumbList", "itemListElement": [
                     {"@type": "ListItem", "position": 1, "name": "Home", "item": DOMAIN + "/"},
                     {"@type": "ListItem", "position": 2, "name": "Yatras", "item": DOMAIN + "/journeys"},

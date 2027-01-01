@@ -61,7 +61,7 @@ def process(path, write):
             if int(m.group(1).replace(',', '')) < 10000: return m.group(0)
             if not PRICE_CTX.search(line) and 'also-card' not in line and 'tour-card' not in line: return m.group(0)
             s = attribute(m.start())
-            if not s: return m.group(0)
+            if not s or not Y[s]['from_price_inr']: return m.group(0)
             new = '₹' + fmt(Y[s]['from_price_inr'])
             if new != m.group(0): changes.append((i + 1, s, m.group(0), new))
             return new
@@ -75,7 +75,7 @@ def process(path, write):
             return new if m.group(0) != new else m.group(0)
         line2 = PRICE.sub(rp, line); line2 = DUR.sub(rd, line2) if True else line2
         # keep numeric "p": field in sync
-        line2 = re.sub(r'("id":"([a-z-]+)"[^{}]*?"p":)(\d+)', lambda m: m.group(1) + (Y[m.group(2)]['from_price_inr'] if m.group(2) in Y else m.group(3)), line2)
+        line2 = re.sub(r'("id":"([a-z-]+)"[^{}]*?"p":)(\d+)', lambda m: m.group(1) + ((Y[m.group(2)]['from_price_inr'] or '0') if m.group(2) in Y else m.group(3)), line2)
         line2 = re.sub(r'("id":"([a-z-]+)"[^{}]*?"dd":)(\d+)', lambda m: m.group(1) + (Y[m.group(2)]['duration'].split('· ')[1].rstrip('D') if m.group(2) in Y else m.group(3)), line2)
         lines[i] = line2
     if write and changes: open(path, 'w').write('\n'.join(lines))
