@@ -750,6 +750,9 @@
   .journey-card-bg.bg-7 { background: linear-gradient(170deg, #8A6FA0 0%, #3A2A50 80%); }
   .journey-card-bg.bg-8 { background: linear-gradient(170deg, #D4AE5F 0%, #6B5018 80%); }
 
+  .journey-card-bg img, .tour-card-image > img, .hero-img-main > img, .hero-img-second > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+  .hero-img-main > .hero-img-overlay::before { content:''; position:absolute; inset:0; z-index:-1; background:rgba(15,31,58,.28); }
+  .hero-img-second > div { background:linear-gradient(to top,rgba(10,22,40,.75),rgba(10,22,40,.15)); z-index:2; }
   .journey-card-bg::after {
     content: '';
     position: absolute;
@@ -1902,16 +1905,16 @@
 <!-- ============ IMMERSIVE HERO — Sacred Portal ============ -->
 <section class="immersive" id="immersive">
   <div class="imm-slide active" data-scene="0">
-    <img src="https://images.unsplash.com/photo-1606722581293-628fa217a6f7?w=2400&q=85&auto=format&fit=crop" alt="Kedarnath" loading="eager" />
+    <img src="https://images.unsplash.com/photo-1730021618560-cdb6b81592c2?w=2800&q=82&auto=format&fit=crop" alt="Kedarnath temple below the Himalaya" loading="eager" />
   </div>
   <div class="imm-slide" data-scene="1">
     <img src="https://images.unsplash.com/photo-1600261669797-1bb7b27939be?w=2400&q=85&auto=format&fit=crop" alt="Varanasi ghats" loading="lazy" />
   </div>
   <div class="imm-slide" data-scene="2">
-    <img src="https://images.unsplash.com/photo-1692173248120-59547c3d4653?w=2400&q=85&auto=format&fit=crop" alt="Meenakshi temple" loading="lazy" />
+    <img src="https://images.unsplash.com/photo-1572146462570-2129a547e6dd?w=2800&q=82&auto=format&fit=crop" alt="Meenakshi temple, Madurai" loading="lazy" />
   </div>
   <div class="imm-slide" data-scene="3">
-    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=2400&q=85&auto=format&fit=crop" alt="Kerala backwaters" loading="lazy" />
+    <img src="https://images.unsplash.com/photo-1641666017842-f94246ef2961?w=2800&q=82&auto=format&fit=crop" alt="Caparisoned elephants at a Kerala temple festival" loading="lazy" />
   </div>
 
   <div class="imm-top">
@@ -2049,6 +2052,7 @@
       <div class="hero-corner-2"></div>
 
       <div class="hero-img-main">
+        <img src="https://images.unsplash.com/photo-1689946727963-be60e05fe278?w=1600&q=82&auto=format&fit=crop" style="object-position:50% 60%" alt="Temple at Hampi at sunset" loading="lazy" />
         <div class="hero-img-overlay">
           <svg class="hero-img-overlay-temple" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="white" stroke-width="1.5">
             <!-- Stylized temple silhouette -->
@@ -2065,6 +2069,7 @@
       </div>
 
       <div class="hero-img-second">
+        <img src="https://images.unsplash.com/photo-1759262988017-199c93bacb6d?w=1000&q=82&auto=format&fit=crop" style="object-position:50% 60%" alt="Kedarnath temple beneath snow peaks" loading="lazy" />
         <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;">
           <span class="hero-img-overlay-text" style="color: var(--gold-light); font-size: 0.85rem;">
             ✦ Char Dham<br>Yatra
@@ -2123,7 +2128,7 @@
 
     <div class="journeys-grid stagger">
       <a href="tour-char-dham.html" class="journey-card">
-        <div class="journey-card-bg bg-1"></div>
+        <div class="journey-card-bg bg-1"><img src="https://images.unsplash.com/photo-1759262988017-199c93bacb6d?w=1000&q=82&auto=format&fit=crop" style="object-position:50% 60%" alt="Kedarnath temple beneath snow peaks" loading="lazy" /></div>
         <div class="journey-card-tag">Most Sought</div>
         <span class="journey-card-glyph">शिव</span>
         <div class="journey-card-content">
@@ -2134,7 +2139,7 @@
       </a>
 
       <a href="tour-jyotirlinga.html" class="journey-card">
-        <div class="journey-card-bg bg-2"></div>
+        <div class="journey-card-bg bg-2"><img src="https://images.unsplash.com/photo-1650868469306-3b9a0a198945?w=1000&q=82&auto=format&fit=crop" style="object-position:38% 50%" alt="Somnath temple, Gujarat" loading="lazy" /></div>
         <div class="journey-card-tag">12 Shrines</div>
         <span class="journey-card-glyph">ज्योति</span>
         <div class="journey-card-content">
@@ -2145,7 +2150,7 @@
       </a>
 
       <a href="tour-krishna.html" class="journey-card">
-        <div class="journey-card-bg bg-4"></div>
+        <div class="journey-card-bg bg-4"><img src="https://images.unsplash.com/photo-1641730259879-ad98e7db7bcb?w=1000&q=82&auto=format&fit=crop" style="object-position:85% 40%" alt="Bronze figure of Krishna playing the flute" loading="lazy" /></div>
         <span class="journey-card-glyph">कृष्ण</span>
         <div class="journey-card-content">
           <h3 class="journey-card-title">Krishna Trail</h3>
@@ -2155,7 +2160,7 @@
       </a>
 
       <a href="tour-vaishno-devi.html" class="journey-card">
-        <div class="journey-card-bg bg-3"></div>
+        <div class="journey-card-bg bg-3"><img src="https://images.unsplash.com/photo-1719377678428-d9bcec6976f3?w=1000&q=82&auto=format&fit=crop" style="object-position:50% 50%" alt="Vaishno Devi shrine lit at night" loading="lazy" /></div>
         <span class="journey-card-glyph">देवी</span>
         <div class="journey-card-content">
           <h3 class="journey-card-title">Vaishno Devi</h3>
@@ -2165,7 +2170,7 @@
       </a>
 
       <a href="tour-tamil-nadu.html" class="journey-card">
-        <div class="journey-card-bg bg-5"></div>
+        <div class="journey-card-bg bg-5"><img src="https://images.unsplash.com/photo-1677935085672-997632c0d618?w=1000&q=82&auto=format&fit=crop" style="object-position:50% 40%" alt="Brihadeeswara temple, Thanjavur" loading="lazy" /></div>
         <span class="journey-card-glyph">तमिल</span>
         <div class="journey-card-content">
           <h3 class="journey-card-title">South India Temples</h3>
@@ -2175,7 +2180,7 @@
       </a>
 
       <a href="tour-tirupati.html" class="journey-card">
-        <div class="journey-card-bg bg-6"></div>
+        <div class="journey-card-bg bg-6"><img src="https://images.unsplash.com/photo-1741003412854-bd4b264c4af3?w=1000&q=82&auto=format&fit=crop" style="object-position:55% 50%" alt="Gopuram of the Tirumala temple below the Seven Hills" loading="lazy" /></div>
         <span class="journey-card-glyph">तिरु</span>
         <div class="journey-card-content">
           <h3 class="journey-card-title">Tirupati Darshan</h3>
@@ -2185,7 +2190,7 @@
       </a>
 
       <a href="tour-kashi.html" class="journey-card">
-        <div class="journey-card-bg bg-7"></div>
+        <div class="journey-card-bg bg-7"><img src="https://images.unsplash.com/photo-1627938823193-fd13c1c867dd?w=1000&q=82&auto=format&fit=crop" style="object-position:50% 50%" alt="Boats at the ghats of Varanasi" loading="lazy" /></div>
         <span class="journey-card-glyph">काशी</span>
         <div class="journey-card-content">
           <h3 class="journey-card-title">Kashi & Ayodhya</h3>
@@ -2195,7 +2200,7 @@
       </a>
 
       <a href="tour-kerala.html" class="journey-card">
-        <div class="journey-card-bg bg-8"></div>
+        <div class="journey-card-bg bg-8"><img src="https://images.unsplash.com/photo-1601220840366-d29aedc7e987?w=1000&q=82&auto=format&fit=crop" style="object-position:55% 50%" alt="Padmanabhaswamy temple, Thiruvananthapuram" loading="lazy" /></div>
         <span class="journey-card-glyph">गुरु</span>
         <div class="journey-card-content">
           <h3 class="journey-card-title">Kerala Temples</h3>
@@ -4203,6 +4208,7 @@
     <div class="tours-grid stagger">
       <a href="tour-char-dham.html" class="tour-card" style="text-decoration: none; color: inherit;">
         <div class="tour-card-image tour-img-1">
+          <img src="https://images.unsplash.com/photo-1730021618560-cdb6b81592c2?w=1200&q=82&auto=format&fit=crop" style="object-position:50% 70%" alt="Kedarnath temple below the Himalaya" loading="lazy" />
           <span class="tour-card-badge">Best Seller</span>
           <span class="tour-card-rating">★ 4.9 (124)</span>
         </div>
@@ -4231,6 +4237,7 @@
 
       <a href="tour-mathura.html" class="tour-card" style="text-decoration: none; color: inherit;">
         <div class="tour-card-image tour-img-2">
+          <img src="https://images.unsplash.com/photo-1661096143891-82d6d72700fc?w=1200&q=82&auto=format&fit=crop" style="object-position:55% 50%" alt="Kusum Sarovar at Govardhan, near Mathura" loading="lazy" />
           <span class="tour-card-badge">New</span>
           <span class="tour-card-rating">★ 4.8 (87)</span>
         </div>
@@ -4259,6 +4266,7 @@
 
       <a href="tour-tamil-nadu.html" class="tour-card" style="text-decoration: none; color: inherit;">
         <div class="tour-card-image tour-img-3">
+          <img src="https://images.unsplash.com/photo-1572146462570-2129a547e6dd?w=1200&q=82&auto=format&fit=crop" style="object-position:50% 45%" alt="Meenakshi temple tank and gopuram, Madurai" loading="lazy" />
           <span class="tour-card-badge">Premium</span>
           <span class="tour-card-rating">★ 4.9 (62)</span>
         </div>
