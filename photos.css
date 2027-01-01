@@ -20,3 +20,6 @@ html, body { padding-top:0; }
 
 /* Notes on the newer yatra pages */
 .yatra-notes p { padding-left:1.2rem; border-left:1px solid rgba(184,146,74,.45); margin-bottom:1rem; }
+
+/* Flight note under What's Included */
+.flight-note { margin-top:2rem; padding:1.2rem 1.4rem; background:rgba(184,146,74,.1); font-family:system-ui,-apple-system,'Segoe UI',sans-serif; font-size:1rem; line-height:1.65; color:#1C2845; max-width:720px; }
