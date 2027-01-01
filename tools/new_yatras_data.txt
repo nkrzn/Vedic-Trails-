@@ -225,8 +225,8 @@ P Muktinath is one of the 108 Divya Desams of the Vaishnavas and is sacred to Bu
 P Nepal needs no visa for Indian citizens and feels close to home. The mountains, though, make their own timetable, and this plan leaves room for that.
 D Arrive Kathmandu | The evening aarti | Arrive and attend the evening aarti at Pashupatinath on the Bagmati. | Arrival transfer; Pashupatinath aarti
 D Kathmandu | The sleeping Vishnu | Morning darshan at Pashupatinath and Guhyeshwari. Budhanilkantha, where Vishnu lies in a pool, and the Swayambhu stupa. | Pashupatinath darshan; Guhyeshwari; Budhanilkantha; Swayambhu
-D To Pokhara | The lake beneath the peaks | Travel to Pokhara by road or air. Evening by Phewa Lake. | Transfer to Pokhara; Phewa Lake
-D Muktinath | The 108 spouts | Morning flight to Jomsom, weather permitting, then by jeep to Muktinath. Darshan at the temple and the eternal flame. Overnight at Jomsom. | Jomsom flight; Jeep to Muktinath; Darshan
+D To Pokhara | The lake beneath the peaks | Drive to Pokhara, or fly if you prefer. Evening by Phewa Lake. | Transfer to Pokhara; Phewa Lake
+D Muktinath | The 108 spouts | Morning flight to Jomsom, weather permitting, then by jeep to Muktinath. Darshan at the temple and the eternal flame. Overnight at Jomsom. | Airport transfers; Jeep to Muktinath; Darshan
 D Back to Pokhara | Shaligrams on the riverbed | Visit Kagbeni on the Kali Gandaki, the river of the shaligrams, and return to Pokhara. | Kagbeni; Return to Pokhara
 D To Kathmandu | By way of Manakamana | Return to Kathmandu. Travellers by road can stop for the Manakamana temple by cable car. | Transfer to Kathmandu; Manakamana if by road
 D Departure | Farewell | Transfer to Kathmandu airport. | Departure transfer
@@ -512,12 +512,11 @@ D Nageshwar and Bet Dwarka | The first Jyotirlinga | Darshan at Nageshwar, then 
 D To Somnath | Along the coast | Drive down the coast by way of Porbandar. Evening aarti at Somnath. | Kirti Mandir, Porbandar; Somnath aarti
 D Somnath | The shrine eternal | Morning darshan, Triveni Sangam and Bhalka Tirth, where Krishna left his body. | Somnath darshan; Triveni Sangam; Bhalka Tirth
 D To Ahmedabad | Across Saurashtra | Drive or take the train to Ahmedabad. | Transfer to Ahmedabad
-D To Ujjain | Shiva's other city | Fly or take the train to Indore, then drive to Ujjain. Evening aarti by the Shipra. | Transfer to Ujjain; Shipra aarti
+D To Ujjain | Shiva's other city | Fly to Indore, or take the train, then drive to Ujjain. Evening aarti by the Shipra. | Transfer to Ujjain; Shipra aarti
 D Ujjain | Mahakal | Bhasma aarti before dawn if passes are granted. Mahakaleshwar, Kal Bhairav and Harsiddhi. | Mahakaleshwar darshan; Kal Bhairav; Harsiddhi
 D Omkareshwar | The island in the Narmada | Drive to Omkareshwar. Darshan at Omkareshwar and Mamleshwar, and a boat around the island. | Omkareshwar; Mamleshwar; Boat on the Narmada
 D Departure | Indore | Drive to Indore airport. | Drive to Indore; Departure transfer
 N Bhasma aarti passes are limited and issued by the temple. We can apply, but cannot promise them.
-N The Ahmedabad to Indore sector is by air or train. Your quote will say which.
 A jyotirlinga, dwarka, ujjain
 F {"rk":["west","north"],"d":["shiva","krishna"],"diff":"easy","s":["devotional","family","cultural"],"th":["jyotirlinga","krishna"],"g":"ओं","tag":""}
 
