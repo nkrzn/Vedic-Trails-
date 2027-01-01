@@ -17,3 +17,6 @@ html, body { padding-top:0; }
   .hero.has-photo { padding-top:0; }
   .hero.has-photo .hero-photo { position:relative; left:50%; width:100vw; transform:translateX(-50%); height:72vw; max-height:30rem; margin-bottom:2.2rem; }
 }
+
+/* Notes on the newer yatra pages */
+.yatra-notes p { padding-left:1.2rem; border-left:1px solid rgba(184,146,74,.45); margin-bottom:1rem; }

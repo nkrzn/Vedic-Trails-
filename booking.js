@@ -8,7 +8,8 @@
   const tourName = document.querySelector('.hero-title')?.innerText?.replace(/\s+/g, ' ').trim()
                 || document.querySelector('h1')?.innerText?.replace(/\s+/g, ' ').trim()
                 || 'this journey';
-  const tourPrice = document.querySelector('.booking-price')?.textContent?.trim() || '';
+  const enquiry  = document.body.hasAttribute('data-enquiry'); // price on request
+  const tourPrice = enquiry ? '' : document.querySelector('.booking-price')?.textContent?.trim() || '';
 
   // ── Inject dialog HTML ────────────────────────────────────
   // Inject minimal style to control SVG sizes in dialog
@@ -45,9 +46,9 @@
     <button class="booking-dialog-close" id="bookingDialogClose" aria-label="Close">✕</button>
 
     <div id="bookingFormState">
-      <div class="booking-dialog-eyebrow">Reserve This Journey</div>
+      <div class="booking-dialog-eyebrow">${enquiry ? 'Ask About This Yatra' : 'Reserve This Journey'}</div>
       <h2 class="booking-dialog-title">${tourName}</h2>
-      <p class="booking-dialog-subtitle">No payment now. Our concierge will contact you within the hour to confirm dates, group size, and your preferences.</p>
+      <p class="booking-dialog-subtitle">${enquiry ? 'No payment now. Tell us your dates and group, and we will send you a written quote.' : 'No payment now. Our concierge will contact you within the hour to confirm dates, group size, and your preferences.'}</p>
 
       ${sankalpaBadge}
 
@@ -88,7 +89,7 @@
 
       <div class="booking-dialog-divider"></div>
 
-      <button class="booking-dialog-submit" id="bookingSubmit">Send reservation request</button>
+      <button class="booking-dialog-submit" id="bookingSubmit">${enquiry ? 'Send request' : 'Send reservation request'}</button>
       <div class="booking-dialog-actions">
         <a href="https://wa.me/919920120186" class="booking-dialog-whatsapp" id="bookingWA" target="_blank" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.413c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
@@ -99,13 +100,13 @@
           Call us now
         </a>
       </div>
-      <p class="booking-dialog-trust">No payment required to reserve. We will call you to confirm every detail before proceeding.</p>
+      <p class="booking-dialog-trust">${enquiry ? 'No payment to enquire.' : 'No payment required to reserve.'} We will call you to confirm every detail before proceeding.</p>
     </div>
 
     <div class="booking-dialog-confirm" id="bookingConfirm">
       <div class="booking-dialog-confirm-glyph">ॐ</div>
-      <h3 class="booking-dialog-confirm-title">Your reservation is received.</h3>
-      <p class="booking-dialog-confirm-body">Our pilgrimage concierge will reach you on WhatsApp within the hour. We look forward to walking this path with you.</p>
+      <h3 class="booking-dialog-confirm-title">${enquiry ? 'Your request is ready to send.' : 'Your reservation is received.'}</h3>
+      <p class="booking-dialog-confirm-body">${enquiry ? 'Please press send in the WhatsApp window that has opened. We will reply with dates and a written quote.' : 'Our pilgrimage concierge will reach you on WhatsApp within the hour. We look forward to walking this path with you.'}</p>
       <div class="booking-dialog-confirm-ref" id="bookingRef"></div>
     </div>
   `;
@@ -147,7 +148,7 @@
     const notes = document.getElementById('bf-notes')?.value || '';
     const sankalpa = sankalpaTxt ? `\nSankalpa: "${sankalpaTxt}"` : '';
 
-    const msg = `Hello Vedic Trails 🙏\n\nI'd like to reserve: *${tourName}*${tourPrice ? ` (${tourPrice})` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}\n\nPlease contact me to confirm.`;
+    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${tourPrice ? ` (${tourPrice})` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}\n\nPlease contact me to confirm.`;
     return encodeURIComponent(msg);
   }
 
