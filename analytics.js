@@ -5,7 +5,7 @@
 // ============================================================
 (function() {
   const POSTHOG_KEY = 'phc_AhQviHxDGvA9WwaECnNkKRzicnsVnM6GcCdHufrNQUxK';        // project key, starts with phc_ (safe to be public)
-  const POSTHOG_REGION = 'eu';   // 'eu' or 'us', must match the PostHog project
+  const POSTHOG_REGION = 'us';   // 'eu' or 'us', must match the PostHog project
 
   const onLiveSite = /^(www\.)?vedictrails\.com$/.test(location.hostname);
   if (!POSTHOG_KEY || !onLiveSite) return;
