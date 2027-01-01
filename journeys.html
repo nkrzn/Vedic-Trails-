@@ -175,6 +175,7 @@ a{text-decoration:none;color:inherit}button{font-family:inherit;cursor:pointer;b
   .sort-bar{padding:0.8rem 1.5rem}.grid{grid-template-columns:1fr;padding:0.5rem 1.5rem 5rem;gap:1.5rem}
   .m-filter{display:flex}.cta-section{grid-template-columns:1fr;padding:3rem 1.5rem;gap:1.5rem}
 }
+.card-top-price-val{display:block;white-space:nowrap}.card-top-price-val.on-request{font-size:.95rem;line-height:1.5}
 </style>
 <style id="vt-nav-css">
 #vt-nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 3rem;background:rgba(251,246,236,0.94);border-bottom:1px solid rgba(184,146,74,0.14);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:background 0.5s ease,border-color 0.5s ease,box-shadow 0.5s ease;}
@@ -429,7 +430,7 @@ function cd(j){
     +'<div class="card-top-sep"></div>'
     +'<div class="card-top-item"><span class="card-top-label">Region</span><span class="card-top-val">'+j.r+'</span></div>'
     +'<div class="card-top-sep"></div>'
-    +'<div class="card-top-price"><span class="card-top-price-from">'+(j.p?'From':'Price')+'</span><span class="card-top-price-val">'+j.pd+'</span></div>'
+    +'<div class="card-top-price"><span class="card-top-price-from">'+(j.p?'From':'Price')+'</span><span class="card-top-price-val'+(j.p?'':' on-request')+'">'+j.pd+'</span></div>'
     +'</div>'
     +'<div class="card-img"><img src="'+im+'" alt="'+PA[j.id]+'" style="object-position:'+PP[j.id]+'" loading="lazy">'+tag+'</div>'
     +'<div class="card-body">'
