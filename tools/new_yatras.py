@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the thirty yatra pages added in January 2027 and lists them on journeys.html.
-  python3 tools/new_yatras.py && python3 tools/sync_yatras.py --write && python3 tools/seo.py
+  python3 tools/new_yatras.py && python3 tools/flights.py && python3 tools/sync_yatras.py --write && python3 tools/seo.py
 Words live in tools/new_yatras_data.txt. Prices live in yatras.csv: while a price is
 blank the page says "On request"; fill it in, run the line above, and it shows."""
 import os, re, csv, json, html
