@@ -1,0 +1,561 @@
+# id | name | hero line 1 | hero line 2 | nights | region | best season | photo | alt | position
+# then: T places, M card line, S hero text, H heading, P paragraphs, D day title | subtitle | text | included; items, N before you go, X extra inclusions, A also consider, F filters json
+@ ardh-kumbh-haridwar | Haridwar Ardh Kumbh Snan | Haridwar | Ardh Kumbh | 3 | Uttarakhand | 14 January to 20 April 2027 | 1653392083932-d5e9e7d2ccd1 | Pilgrims crossing to Har Ki Pauri, Haridwar | 50% 50%
+T Har Ki Pauri · Rishikesh · Mansa Devi
+M The river, the hour, and lakhs of people who came for the same dip.
+S Every twelve years, midway between two full Kumbhs, Haridwar holds the Ardh Kumbh. For a few weeks of 2027 the ghats fill before dawn, and a single dip at the right hour is held to carry the weight of a lifetime.
+H One dip, at the right hour, <em>on the right ghat.</em>
+P The Ardh Kumbh at Haridwar runs from 14 January to 20 April 2027. The three Amrit Snan days announced are 6 March, 8 March and 14 April, when the akharas walk to the river in procession before the public bathes.
+P Those days are the most powerful and the most crowded. Roads close, vehicles stop well short of the ghats, and you will walk. If you want the river without the crush, we suggest the quieter bathing days in between.
+D Arrive Haridwar | Evening on the ghats | Arrive by air at Dehradun or by train at Haridwar and settle in. In the evening, if the crowd plan allows, we walk to the ghats for the Ganga aarti. Your guide explains the routes, meeting points and timings for the bathing day. | Arrival transfer; Ganga aarti; Briefing for the bathing day
+D The Snan | Before sunrise | An early start for the river. We bathe at the ghat open to the public that day, with your guide beside you from hotel to water and back. The rest of the day is kept free, because the walk out takes longer than the walk in. | Guided walk to the ghat; Time to rest; Evening satsang if the camps are open to visitors
+D Rishikesh | Upstream, where it is quieter | Drive to Rishikesh when the roads allow. Visit the ashrams along the river, walk across to Swarg Ashram, and sit for the evening aarti by the water. | Rishikesh ashrams; Riverside aarti; Return to hotel
+D Mansa Devi and departure | A last look at the river | Morning darshan at Mansa Devi above the town, if the ropeway and paths are open. Transfer to Haridwar station or Dehradun airport, with extra time built in for diversions. | Mansa Devi; Departure transfer
+N Expect to walk several kilometres on bathing days. Vehicles are not allowed near the ghats.
+N The administration can change routes, timings and ghats at short notice, and we follow their orders.
+N Rooms are limited. We confirm your dates only after the hotel confirms them.
+A haridwar-rishikesh, kedarnath-badrinath, kashi
+F {"rk":["north"],"d":["shiva","vishnu"],"diff":"moderate","s":["devotional","solo"],"th":["himalayan"],"g":"कुं","tag":"2027 only","feat":true}
+
+@ haridwar-rishikesh | Haridwar & Rishikesh | Haridwar | & Rishikesh | 3 | Uttarakhand | September to April | 1607406374368-809f8ec7f118 | Shiva seated above the Ganga at Rishikesh | 50% 45%
+T Har Ki Pauri · Mansa Devi · Triveni Ghat · Swarg Ashram
+M Where the Ganga leaves the mountains and meets the plains.
+S The Ganga comes down from the Himalaya at Rishikesh and reaches the plains at Haridwar. Between the two lie thirty kilometres of ashrams, ghats and lamps on the water.
+H The river arrives here <em>before it belongs to anyone.</em>
+P Haridwar means the gateway to Hari. For centuries pilgrims have stopped here before climbing to the Char Dham, and families have come to bring the ashes of those they loved.
+P Rishikesh, upstream, is where seekers stayed. It is a town of ashrams and footbridges, quieter at dawn than at any other hour. This is a gentle yatra, and a good first one.
+D Arrive Haridwar | The evening aarti | Arrive at Dehradun airport or Haridwar station. In the evening, take your place at Har Ki Pauri for the Ganga aarti and float a diya on the river. | Arrival transfer; Ganga aarti at Har Ki Pauri
+D The hill temples | Mansa Devi and Chandi Devi | Morning darshan at Mansa Devi and Chandi Devi, the two goddess temples on the hills either side of the river. Afternoon at Daksheshwar Mahadev in Kankhal. Drive to Rishikesh by evening. | Mansa Devi and Chandi Devi; Daksheshwar Mahadev; Drive to Rishikesh
+D Rishikesh | Ashrams and footbridges | Walk the ashrams of Swarg Ashram and the lanes near Ram Jhula. Visit Neelkanth Mahadev in the forest above the town if you have the energy for the drive. Evening aarti by the river. | Ashram visits; Neelkanth Mahadev; Riverside aarti
+D Departure | Sunrise by the water | A quiet hour by the river, with yoga if you would like it. Transfer to Dehradun airport or Haridwar station. | Optional yoga; Departure transfer
+N During the Ardh Kumbh, 14 January to 20 April 2027, rooms and roads are under heavy pressure. Ask us for the quieter dates.
+N Har Ki Pauri is busiest on weekends and full-moon days.
+A ardh-kumbh-haridwar, kainchi-nainital, kedarnath
+F {"rk":["north"],"d":["shiva","shakti"],"diff":"easy","s":["family","devotional","solo","elder"],"th":["himalayan"],"g":"गं","tag":""}
+
+@ kedarnath-badrinath | Kedarnath & Badrinath | Kedarnath | & Badrinath | 6 | Uttarakhand | May, June, September, October | 1722619793183-3787ca05d61f | Pilgrims before Kedarnath temple | 50% 60%
+T Guptkashi · Kedarnath · Badrinath · Mana
+M Shiva in the snow and Vishnu beside the hot spring, in one week.
+S Two of the four Himalayan dhams, reached by road and on foot. Shiva at Kedarnath, Vishnu at Badrinath, and the long valley of the Alaknanda between them.
+H Two shrines, <em>two days' drive apart.</em>
+P Kedarnath is one of the twelve Jyotirlingas and the highest of them, in a bowl of snow peaks above the Mandakini. There is no road to it. You walk, ride or fly the last stretch.
+P Badrinath stands beside the Alaknanda under the Neelkanth peak, with hot springs at its foot where pilgrims bathe before darshan. Going to Kedarnath first and then to Badrinath is the traditional order.
+D Arrive Haridwar | The gateway | Arrive at Dehradun airport or Haridwar station. Evening aarti at Har Ki Pauri and a briefing for the mountains. | Arrival transfer; Ganga aarti; Yatra briefing
+D Haridwar to Guptkashi | Up the Mandakini valley | A full day's drive through Devprayag, where the Alaknanda and Bhagirathi meet, and Rudraprayag. Stay near Guptkashi. | Devprayag sangam; Drive to Guptkashi
+D To Kedarnath | The climb | Shuttle to Gaurikund, then about 16 kilometres up by foot, pony or palki. Evening aarti at the temple. Simple stay at Kedarnath. | Shuttle to Gaurikund; Evening aarti; Stay at Kedarnath
+D Morning darshan and descent | The Jyotirlinga | Darshan in the early hours, then walk down at your own pace. Return to Guptkashi for a proper bed. | Morning darshan; Descent; Return to Guptkashi
+D To Badrinath | Across the ridges | Drive by way of Ukhimath and Joshimath to Badrinath. Bathe at Tapt Kund and attend the evening aarti. | Drive to Badrinath; Tapt Kund; Evening aarti
+D Badrinath and Mana | The last village | Morning darshan, then Mana village near the border, with Vyas Gufa and Bhim Pul. Drive down to Pipalkoti or Rudraprayag. | Badrinath darshan; Mana village; Drive down the valley
+D Return to Haridwar | Back to the plains | Drive to Haridwar or Dehradun for your onward journey. Please book departures late in the evening or for the next day. | Drive to Haridwar; Departure transfer
+N Yatra registration is compulsory for every pilgrim. We help you with it.
+N Kedarnath is above 3,500 metres. Anyone over 55, or with heart, lung or blood pressure trouble, should see a doctor before booking.
+N Rain and landslides can close the road. We keep the plan flexible and may change stops.
+N Opening and closing dates are announced each year by the temple committee.
+A kedarnath-badrinath-helicopter, kedarnath, char-dham
+F {"rk":["north","himalayan"],"d":["shiva","vishnu"],"diff":"moderate","s":["family","devotional"],"th":["chardham","himalayan","jyotirlinga"],"g":"के","tag":""}
+
+@ kedarnath-badrinath-helicopter | Kedarnath & Badrinath by Helicopter | Kedarnath & Badrinath | by helicopter | 3 | Uttarakhand | May, June, September, October | 1629981352504-b7f5210501c3 | Kedarnath temple spire against the peaks | 60% 50%
+T Dehradun · Kedarnath · Badrinath
+M Both shrines without the long road, when time or health is short.
+S For those who cannot give a week to the road, or whose knees will not manage the climb. Two dhams in three nights, with the Himalaya passing beneath you.
+H The same two shrines, <em>without the long road.</em>
+P Flying shortens the distance. It does not remove the mountains. You will still feel the altitude, and the weather will still have the last word.
+P We plan this yatra around early morning flying, when the valleys are clearest, and we keep a margin for the days when nothing flies.
+D Arrive Dehradun | Rest and briefing | Arrive at Dehradun and rest. Weight check, documents and a briefing on flying times. | Arrival transfer; Flight briefing
+D To Kedarnath | The Jyotirlinga | Morning flight towards Kedarnath, weather permitting. Darshan, time in the temple courtyard, and overnight in the Kedarnath or Guptkashi area. | Helicopter sector; Kedarnath darshan; Overnight in the valley
+D To Badrinath | Vishnu's seat | Fly to Badrinath. Bathe at Tapt Kund, darshan, and a visit to Mana village if time allows. Overnight at Badrinath. | Helicopter sector; Badrinath darshan; Tapt Kund
+D Return to Dehradun | Back over the ridges | Morning flight to Dehradun and onward transfer. | Helicopter sector; Departure transfer
+N Flights depend on weather and on the aviation authority's clearance. Delays and cancellations are common.
+N Ask us for the refund terms in writing before you pay. They will be on your quote.
+N Body weight affects the seat allocation and can change the fare.
+N Yatra registration is compulsory for every pilgrim, including those who fly.
+A char-dham-helicopter, kedarnath-badrinath, kedarnath
+X Helicopter sectors named in your quote
+F {"rk":["north","himalayan"],"d":["shiva","vishnu"],"diff":"easy","s":["family","luxury","elder"],"th":["chardham","himalayan","jyotirlinga"],"g":"दो","tag":"By helicopter"}
+
+@ char-dham-helicopter | Char Dham by Helicopter | Char Dham | by helicopter | 5 | Uttarakhand | May, June, September, October | 1606722581293-628fa217a6f7 | Snow peaks above the Kedarnath valley | 50% 50%
+T Yamunotri · Gangotri · Kedarnath · Badrinath
+M Four shrines in six days, for those who cannot give the road eleven.
+S The four dhams of the Himalaya in six days. Yamunotri, Gangotri, Kedarnath and Badrinath, in the order pilgrims have always taken them.
+H Four shrines, one unbroken arc, <em>west to east.</em>
+P By road the Char Dham takes ten nights or more. By air it takes five, with a night close to each shrine so that you have time for more than a hurried darshan.
+P The order stays the same as it always was. The Yamuna first, then the Ganga, then Shiva, then Vishnu.
+D Arrive Dehradun | Rest and briefing | Arrive, rest, and go through documents, weight checks and flying times. | Arrival transfer; Flight briefing
+D Yamunotri | The source of the Yamuna | Fly to Kharsali. Reach the temple on foot, by pony or by palki, about six kilometres each way. Overnight at Kharsali. | Helicopter sector; Yamunotri darshan; Overnight at Kharsali
+D Gangotri | Where the Ganga came down | Fly to Harsil and drive to Gangotri for darshan and time by the Bhagirathi. Overnight at Harsil. | Helicopter sector; Drive to Gangotri; Overnight at Harsil
+D Kedarnath | The Jyotirlinga | Fly to the Guptkashi area and onward to Kedarnath by shuttle. Darshan, then overnight in the valley. | Helicopter sector; Kedarnath shuttle; Darshan
+D Badrinath | Vishnu's seat | Fly to Badrinath. Tapt Kund, darshan, evening aarti, and Mana village if time allows. | Helicopter sector; Badrinath darshan; Evening aarti
+D Return to Dehradun | Journey's end | Morning flight to Dehradun and onward transfer. | Helicopter sector; Departure transfer
+N Flights depend on weather and on the aviation authority's clearance. Keep a spare day after the yatra.
+N Ask us for the refund terms in writing before you pay. They will be on your quote.
+N Body weight affects the seat allocation and can change the fare.
+N Yatra registration is compulsory for every pilgrim, including those who fly.
+A char-dham, kedarnath-badrinath-helicopter, kedarnath-badrinath
+X Helicopter sectors named in your quote
+F {"rk":["north","himalayan"],"d":["shiva","vishnu"],"diff":"easy","s":["family","luxury","elder"],"th":["chardham","himalayan","jyotirlinga"],"g":"चार","tag":"By helicopter"}
+
+@ puri-konark | Puri, Konark & Bhubaneswar | Puri, Konark | & Bhubaneswar | 4 | Odisha | October to March, and Rath Yatra | 1594097206202-d9e64f8f62d3 | The Sun Temple at Konark at sunset | 70% 50%
+T Jagannath · Konark · Lingaraj · Chilika
+M Jagannath by the sea, and a sun god's chariot carved in stone.
+S Jagannath, lord of the universe, lives by the sea at Puri. Along the coast the Sun Temple still pulls its stone chariot towards the dawn.
+H A god who leaves his temple <em>to meet his people.</em>
+P Once a year Jagannath comes out of his temple on a wooden chariot, so that everyone may see him. The rest of the year, the people go to him, and eat from one of the largest temple kitchens in the world.
+P The golden triangle of Odisha is short and easy to travel. Bhubaneswar for its temples, Konark for its stone, Puri for its god, and the lagoon at Chilika for an afternoon of quiet.
+D Arrive Bhubaneswar | The temple city | Arrive and visit Mukteshwar, Rajarani and the Lingaraj temple. Overnight in Bhubaneswar. | Arrival transfer; Bhubaneswar temples
+D Konark to Puri | The Sun Temple | Drive to Dhauli and on to Konark for the great wheels of the Sun Temple. Follow the marine drive to Puri and reach in time for the evening. | Dhauli; Konark Sun Temple; Drive to Puri
+D Jagannath darshan | The lord of the universe | Darshan at the Jagannath temple and mahaprasad from the temple kitchen. Visit Gundicha temple in the afternoon and walk by the sea at dusk. | Jagannath darshan; Mahaprasad; Gundicha temple
+D Chilika | The lagoon | Drive to Satapada for a boat on Chilika lake, known for its dolphins and winter birds. Return to Puri. | Boat on Chilika; Return to Puri
+D Raghurajpur and departure | The painters' village | Stop at Raghurajpur, where families paint pattachitra, on the way to Bhubaneswar airport. | Raghurajpur; Departure transfer
+N The Jagannath and Lingaraj temples admit Hindus only.
+N Phones, cameras and leather are not allowed inside the Jagannath temple.
+N During Rath Yatra, in June or July, rooms must be booked months ahead.
+A puri-rameswaram, bengal, kamakhya
+F {"rk":["east"],"d":["krishna","vishnu"],"diff":"easy","s":["family","devotional","cultural","elder"],"th":["chardham","krishna"],"g":"ଜ","tag":""}
+
+@ amritsar | Amritsar & Golden Temple | Amritsar | & the Golden Temple | 2 | Punjab | October to March | 1621377099913-ac1ec4848e52 | The Golden Temple across the sarovar, Amritsar | 60% 60%
+T Harmandir Sahib · Jallianwala Bagh · Wagah
+M Four doors, open to everyone, and a kitchen that never closes.
+S Harmandir Sahib has a door on each of its four sides, so that anyone may enter from anywhere. Inside, the singing begins before dawn and ends late at night.
+H Four doors, <em>and not one of them is shut.</em>
+P The Golden Temple is the holiest gurdwara of the Sikhs. It sits low, so that you step down to enter. Its kitchen serves a free meal to everyone who comes, sitting side by side on the floor.
+P We plan your time around the two hours when the place is at its best. The Palki ceremony late at night, and the stillness before sunrise.
+D Arrive Amritsar | First sight, by night | Arrive and settle in. Visit Harmandir Sahib after dark, when the gold lies on the water, and stay for the Palki ceremony. | Arrival transfer; Evening at the Golden Temple; Palki ceremony
+D Amritsar | Langar, memory and the border | Return at dawn for the morning kirtan. Share langar, and serve in the kitchen if you wish. Visit Jallianwala Bagh and the Durgiana temple, then the evening ceremony at the Attari-Wagah border. | Morning kirtan; Langar; Jallianwala Bagh; Border ceremony
+D Departure | One last round of the sarovar | Time for a final parikrama or the old bazaars before your transfer to the airport or station. | Free morning; Departure transfer
+N Cover your head, remove your shoes and wash your feet before entering. Scarves are available.
+N The border ceremony can be stopped or changed at short notice for security.
+A vaishno-devi-amritsar, vaishno-devi, himachal
+F {"rk":["north"],"d":["sikh"],"diff":"easy","s":["family","cultural","elder","solo"],"th":["offbeat"],"g":"ੴ","tag":""}
+
+@ vaishno-devi-amritsar | Vaishno Devi & Amritsar | Vaishno Devi | & Amritsar | 4 | Jammu · Punjab | March to June, September to November | 1609947017136-9daf32a5eb16 | The Golden Temple and its causeway, Amritsar | 55% 50%
+T Katra · Bhawan · Harmandir Sahib · Wagah
+M The mother in the mountain, and the temple on the water.
+S A climb through the night to the mother's cave, then down to the plains and the golden light of Amritsar. Two of the north's great pilgrimages in one short journey.
+H The mother calls, <em>and then the water stills you.</em>
+P Devotees say that nobody reaches Vaishno Devi unless she calls. The walk from Katra is about 13 kilometres each way, along a wide and well lit path.
+P After the climb, Amritsar is rest. You sit by the sarovar, you eat what everyone eats, and you listen.
+D Arrive Jammu, drive to Katra | At the foot of the hill | Arrive at Jammu or Katra. Collect your yatra card and prepare for the climb. | Arrival transfer; Yatra registration help
+D The climb | Ardhkuwari and the Bhawan | Walk, ride or take the battery car on part of the route. Darshan at the Bhawan and at Bhairavnath above it. Return to Katra. | Vaishno Devi darshan; Bhairavnath; Return to Katra
+D Katra to Amritsar | Down to the plains | Drive to Amritsar, about six hours with stops. Evening at the Golden Temple. | Drive to Amritsar; Evening at the Golden Temple
+D Amritsar | Langar and the border | Morning kirtan and langar. Jallianwala Bagh, then the evening ceremony at the Attari-Wagah border. | Morning kirtan; Langar; Jallianwala Bagh; Border ceremony
+D Departure | One last round of the sarovar | Transfer to Amritsar airport or station. | Departure transfer
+N Helicopter and battery car seats are released by the shrine board and sell out. We cannot promise them.
+N The climb is steep in parts. Ponies and palkis are available from Katra.
+N The border ceremony can be stopped or changed at short notice for security.
+A vaishno-devi, amritsar, himachal
+F {"rk":["north","himalayan"],"d":["shakti","sikh"],"diff":"moderate","s":["family","devotional"],"th":["shakti","himalayan"],"g":"माँ","tag":""}
+
+@ varanasi-prayagraj | Varanasi & Prayagraj | Varanasi | & Prayagraj | 3 | Uttar Pradesh | October to March | 1674358596018-5b768ca9cfd1 | Boats at the Triveni Sangam, Prayagraj | 55% 55%
+T Kashi Vishwanath · Dashashwamedh · Sarnath · Triveni Sangam
+M Shiva's city on the Ganga, and the place where three rivers meet.
+S Kashi, which Shiva is said never to leave, and Prayag, where the Ganga meets the Yamuna and the unseen Saraswati. A short yatra between two of India's oldest holy places.
+H Three rivers, <em>one of which you cannot see.</em>
+P In Varanasi the day begins on the water. Boats move along the ghats while the city bathes, prays and burns its dead, all within the same hour.
+P Prayagraj lies about 120 kilometres upstream. You take a boat to the line where the brown water of the Ganga meets the green of the Yamuna, and you bathe there.
+D Arrive Varanasi | The evening aarti | Arrive and settle in. Watch the Ganga aarti at Dashashwamedh Ghat from a boat or the steps. | Arrival transfer; Ganga aarti
+D Kashi | Sunrise to Sarnath | A boat at sunrise past the ghats. Darshan at Kashi Vishwanath, Annapurna and Kal Bhairav. Afternoon at Sarnath, where the Buddha first taught. | Sunrise boat; Kashi Vishwanath darshan; Sarnath
+D Prayagraj | The Triveni Sangam | Drive to Prayagraj. Boat to the Sangam for the snan, then Bade Hanuman and Akshayavat in the fort, if open. Return to Varanasi. | Boat to the Sangam; Bade Hanuman; Return to Varanasi
+D Departure | One more morning | A last walk through the lanes before your transfer. | Free morning; Departure transfer
+N Phones and bags are not allowed inside Kashi Vishwanath. Lockers are available.
+N In high water, from July to September, boats may stop and the aarti moves up the steps.
+A kashi, ayodhya-weekend, uttar-pradesh
+F {"rk":["north"],"d":["shiva"],"diff":"easy","s":["family","devotional","cultural","elder"],"th":["jyotirlinga"],"g":"प्र","tag":""}
+
+@ madurai-rameswaram-kanyakumari | Madurai, Rameswaram & Kanyakumari | Madurai, Rameswaram | & Kanyakumari | 5 | Tamil Nadu · Kerala | October to March | 1610902552120-c577dbde88a8 | The sun behind the Thiruvalluvar statue, Kanyakumari | 50% 50%
+T Meenakshi · Ramanathaswamy · Dhanushkodi · Kanyakumari
+M From the goddess of Madurai to the last land of India.
+S The goddess who rules Madurai, the linga that Rama worshipped at Rameswaram, and the point where three seas meet. Southern India, down to its very tip.
+H Keep going south <em>until the land runs out.</em>
+P At Rameswaram, Rama is said to have worshipped Shiva before and after Lanka. Pilgrims bathe in the sea and then in the 22 wells of the temple before they see the linga.
+P Kanyakumari is where you see the sun rise from one sea and set into another. In between, the road passes through palm groves and temple towns.
+D Arrive Madurai | The goddess's city | Arrive and visit the Meenakshi temple. Stay for the night ceremony, when Shiva is carried to Meenakshi's chamber. | Arrival transfer; Meenakshi temple; Night ceremony
+D To Rameswaram | Across the water | Drive to Rameswaram and cross to the island. Evening darshan at Ramanathaswamy and a walk down its long corridors. | Drive to Rameswaram; Evening darshan
+D Rameswaram | The 22 wells and Dhanushkodi | Agni Theertham and the 22 wells at dawn, then darshan. Afternoon at Dhanushkodi, near the line of Ram Setu. | The 22 wells; Ramanathaswamy darshan; Dhanushkodi
+D To Kanyakumari | The last land | Drive south to Kanyakumari, with Tiruchendur on the way if time allows. Watch the sun go down. | Drive to Kanyakumari; Sunset
+D Kanyakumari to Trivandrum | Sunrise, then Padmanabha | Sunrise over the sea, the ferry to the rock memorial and the Kumari Amman temple. Visit Suchindram and drive to Trivandrum. | Sunrise; Rock memorial ferry; Suchindram; Drive to Trivandrum
+D Padmanabhaswamy and departure | The sleeping Vishnu | Early darshan at Padmanabhaswamy, then transfer to Trivandrum airport. | Padmanabhaswamy darshan; Departure transfer
+N Padmanabhaswamy admits Hindus only. Men wear a mundu and women a saree or long skirt.
+N Carry a change of clothes for the 22 wells.
+N The rock memorial ferry stops in rough seas.
+A tamil-nadu, kerala, puri-rameswaram
+F {"rk":["south"],"d":["shiva","shakti","vishnu"],"diff":"easy","s":["family","devotional","cultural","elder"],"th":["south","jyotirlinga","ramayana"],"g":"கு","tag":""}
+
+@ amarnath | Amarnath Yatra | Amarnath | Yatra | 5 | Kashmir | July and August | 1666501546683-f308f97016c7 | Mountain valley near Pahalgam, Kashmir | 50% 50%
+T Srinagar · Baltal · Amarnath cave
+M A linga of ice, in a cave that opens for a few weeks a year.
+S In a cave high in the Kashmir Himalaya, ice forms into a linga each summer. Here, the story says, Shiva told Parvati the secret of immortality.
+H A secret told once, <em>in a cave of ice.</em>
+P Shiva wanted nobody to overhear. So on the way to the cave he left behind his bull, his moon, his snakes and his son, one at each halt. Pilgrims walk past those places today.
+P The cave is at about 3,900 metres. There are two routes. Baltal is short and steep and can be done in a day. Pahalgam is longer and gentler and takes several. This plan uses Baltal.
+D Arrive Srinagar | By the lake | Arrive and rest. Gentle evening by Dal Lake to help you adjust to the height. | Arrival transfer; Rest and briefing
+D To Baltal | The base camp | Drive through Sonamarg to the Baltal area, in the security convoy where required. Early night. | Drive to Baltal area; Permit check
+D The cave | The ice linga | Start before dawn. About 14 kilometres each way, on foot, by pony or by palki. Darshan, then return to base by evening. | Yatra to the cave; Darshan; Return to base
+D Spare day and return | For weather | This day is kept for bad weather. If all has gone well, drive back to Srinagar and rest. | Weather buffer; Drive to Srinagar
+D Srinagar | The old temples | Shankaracharya temple above the lake and Kheer Bhawani at Tulmulla. | Shankaracharya temple; Kheer Bhawani
+D Departure | Farewell to the valley | Transfer to Srinagar airport. | Departure transfer
+N Each pilgrim needs a permit and a compulsory health certificate from a doctor approved by the shrine board.
+N The shrine board registers people aged 13 to 70. It does not register women more than six weeks pregnant.
+N The 2027 dates are not announced yet. We confirm your dates after the board does.
+N The yatra can stop at any time for weather or security. Read the official travel advice before you book.
+A kailash-mansarovar, vaishno-devi, kedarnath
+F {"rk":["north","himalayan"],"d":["shiva"],"diff":"moderate","s":["devotional","solo"],"th":["himalayan"],"g":"अम","tag":"July and August"}
+
+@ nashik-kumbh | Nashik Simhastha Kumbh | Nashik | Simhastha Kumbh | 2 | Maharashtra | 2 August to 12 September 2027 | 1763836281222-3ee557f86ce4 | Temple spire and flags at Trimbakeshwar | 50% 40%
+T Ramkund · Panchavati · Trimbakeshwar
+M Once in twelve years, the Godavari becomes the Ganga.
+S Once in twelve years, when Jupiter enters Leo, the Kumbh comes to the Godavari. Nashik and Trimbakeshwar share it, one for the Vaishnava akharas and one for the Shaiva.
+H Twelve years of waiting, <em>for one morning at the river.</em>
+P The Amrit Snan days announced for 2027 are 2 August, 31 August, 11 September at Nashik and 12 September at Trimbakeshwar.
+P Nashik is also where Rama is said to have lived during his exile, at Panchavati. Trimbakeshwar is one of the twelve Jyotirlingas and the place where the Godavari rises.
+D Arrive Nashik | Panchavati | Arrive by road from Mumbai or by air or train. Visit Panchavati, Kalaram temple and Sita Gufa, if the crowd plan allows. | Arrival transfer; Panchavati; Briefing for the bathing day
+D The Snan | Ramkund or Kushavarta | An early start for the ghat open to the public that day. Your guide stays with you from hotel to water and back. The rest of the day is free. | Guided walk to the ghat; Time to rest
+D Trimbakeshwar and departure | Source of the Godavari | Darshan at Trimbakeshwar where access allows, then transfer to Nashik or Mumbai. | Trimbakeshwar darshan; Departure transfer
+N Expect to walk several kilometres on bathing days. Vehicles are not allowed near the ghats.
+N It is the monsoon. Bring rain cover and shoes with grip.
+N Rooms are limited. We confirm your dates only after the hotel confirms them.
+A shirdi, jyotirlinga-mh, ardh-kumbh-haridwar
+F {"rk":["west"],"d":["shiva","rama"],"diff":"moderate","s":["devotional","solo"],"th":["jyotirlinga","ramayana"],"g":"सिं","tag":"2027 only"}
+
+@ nepal | Nepal: Pashupatinath & Muktinath | Pashupatinath | & Muktinath | 6 | Nepal | March to June, September to November | 1648298470994-7065f521375c | The gilded roofs of Pashupatinath, Kathmandu | 50% 45%
+T Pashupatinath · Budhanilkantha · Pokhara · Muktinath
+M Shiva by the Bagmati, and a flame that burns on water.
+S Pashupatinath, lord of all living things, on the banks of the Bagmati. Then north to Muktinath, where a small flame burns beside running water under the Annapurna range.
+H Fire, water and stone, <em>at the edge of Tibet.</em>
+P Muktinath is one of the 108 Divya Desams of the Vaishnavas and is sacred to Buddhists too. Behind the temple, 108 spouts pour ice-cold water, and the brave run under all of them.
+P Nepal needs no visa for Indian citizens and feels close to home. The mountains, though, make their own timetable, and this plan leaves room for that.
+D Arrive Kathmandu | The evening aarti | Arrive and attend the evening aarti at Pashupatinath on the Bagmati. | Arrival transfer; Pashupatinath aarti
+D Kathmandu | The sleeping Vishnu | Morning darshan at Pashupatinath and Guhyeshwari. Budhanilkantha, where Vishnu lies in a pool, and the Swayambhu stupa. | Pashupatinath darshan; Guhyeshwari; Budhanilkantha; Swayambhu
+D To Pokhara | The lake beneath the peaks | Travel to Pokhara by road or air. Evening by Phewa Lake. | Transfer to Pokhara; Phewa Lake
+D Muktinath | The 108 spouts | Morning flight to Jomsom, weather permitting, then by jeep to Muktinath. Darshan at the temple and the eternal flame. Overnight at Jomsom. | Jomsom flight; Jeep to Muktinath; Darshan
+D Back to Pokhara | Shaligrams on the riverbed | Visit Kagbeni on the Kali Gandaki, the river of the shaligrams, and return to Pokhara. | Kagbeni; Return to Pokhara
+D To Kathmandu | By way of Manakamana | Return to Kathmandu. Travellers by road can stop for the Manakamana temple by cable car. | Transfer to Kathmandu; Manakamana if by road
+D Departure | Farewell | Transfer to Kathmandu airport. | Departure transfer
+N Indian citizens need a passport or voter identity card to enter Nepal by air.
+N Jomsom flights are often cancelled by wind. The fallback is a long drive, and we plan for it.
+N Muktinath is at about 3,700 metres. See a doctor first if you have heart or lung trouble.
+A kailash-mansarovar, buddhist, sri-lanka
+F {"rk":["himalayan","north"],"d":["shiva","vishnu","buddhist"],"diff":"moderate","s":["family","devotional","cultural"],"th":["himalayan","buddhist"],"g":"पशु","tag":"International"}
+
+@ kailash-mansarovar | Kailash Mansarovar | Kailash | Mansarovar | 12 | Nepal · Tibet | May to September | 1691166502012-5dc9c769a1d3 | The south face of Mount Kailash | 50% 45%
+T Kathmandu · Mansarovar · Kailash parikrama
+M The mountain nobody climbs, because it is already occupied.
+S Four faiths hold this mountain sacred, and nobody has climbed it. Pilgrims walk around it instead, and bathe in the lake at its feet.
+H You do not climb it. <em>You walk around it.</em>
+P For Hindus, Kailash is the home of Shiva. Buddhists, Jains and the followers of Bon hold it sacred as well. The parikrama is about 52 kilometres and crosses the Dolma La pass at more than 5,600 metres.
+P This is the hardest yatra we describe, and it is open for enquiries only. Permits are limited, they are decided by the Chinese authorities, and some pilgrims were stranded in Nepal in 2026 when theirs did not come. We take no payment until the permit position is clear.
+D Arrive Kathmandu | Gathering | Arrive and rest. Evening aarti at Pashupatinath. | Arrival transfer; Pashupatinath aarti
+D Kathmandu | Papers and preparation | Permits, equipment check and a medical briefing. | Document check; Medical briefing
+D To the border | Syabrubesi | Drive north to Syabrubesi near the Tibet border. | Drive to Syabrubesi
+D To Kerung | Into Tibet | Cross the border and continue to Kerung. | Border formalities; Kerung
+D Kerung | Getting used to the height | A full day to adjust before going higher. | Acclimatisation walk
+D To Saga | The plateau | Drive across the Tibetan plateau to Saga. | Drive to Saga
+D Lake Mansarovar | The lake of the mind | Drive to Mansarovar. First sight of Kailash across the water. | Drive to Mansarovar; Time by the lake
+D Puja and Darchen | At the foot of the mountain | Puja by the lake, then drive to Darchen. | Mansarovar puja; Drive to Darchen
+D Parikrama, day one | Yamadwar to Dirapuk | Begin at Yamadwar and walk about 12 kilometres to Dirapuk, under the north face. | Yamadwar; Walk to Dirapuk
+D Parikrama, day two | Dolma La | The hardest day. Over the Dolma La pass, past Gauri Kund, and down to Zuthulphuk. | Dolma La pass; Gauri Kund; Zuthulphuk
+D Parikrama, day three | Closing the circle | A short walk to finish the parikrama, then drive to Saga. | Final walk; Drive to Saga
+D To Kerung | The way back | Drive back across the plateau to Kerung. | Drive to Kerung
+D Return to Kathmandu | Home | Cross into Nepal and drive to Kathmandu. Please book your flight home for the next day. | Border formalities; Drive to Kathmandu
+N Enquiry only. We do not accept bookings or payment for this yatra yet.
+N You need a passport, a Chinese visa and a Tibet permit. India's foreign ministry advises pilgrims not to leave home without them.
+N In 2026 the upper age limit was about 70 for Indian passport holders. Expect a medical check.
+N Altitude sickness here can be fatal. Travel insurance with evacuation cover is essential.
+N The border crossing can close without warning.
+A adi-kailash, nepal, amarnath
+F {"rk":["himalayan","north"],"d":["shiva","buddhist","jain"],"diff":"difficult","s":["devotional","solo"],"th":["himalayan","buddhist"],"g":"कै","tag":"Enquiry only"}
+
+@ adi-kailash | Adi Kailash & Om Parvat | Adi Kailash | & Om Parvat | 7 | Uttarakhand · Kumaon | May, June, September, October | 1772082177577-54f617aee8f3 | Mountain road on the way to Adi Kailash | 50% 60%
+T Dharchula · Gunji · Adi Kailash · Om Parvat
+M Kailash's twin on the Indian side, and a mountain that writes Om in snow.
+S Close to the Tibet border stands a mountain so like Kailash that it carries its name. A day away, snow settles on a dark rock face in the shape of Om.
+H Kailash's likeness, <em>without leaving India.</em>
+P Until a few years ago this was a long trek. Now a mountain road runs most of the way, and more pilgrims came in two months of 2026 than in all of the year before.
+P The road is new, rough and high. We spread the climb over several days so that your body has time to catch up.
+D Arrive Kathgodam | Into Kumaon | Arrive at Kathgodam or Pantnagar and drive to Almora or Bhimtal. | Arrival transfer; Drive into the hills
+D To Pithoragarh | Jageshwar on the way | Visit the old temple group at Jageshwar and continue to Pithoragarh. | Jageshwar temples; Drive to Pithoragarh
+D To Dharchula | Papers | Drive to Dharchula for the medical check and the Inner Line Permit. | Medical check; Inner Line Permit help
+D To Gunji | Above the tree line | Change to mountain vehicles and drive up the Kali valley to Gunji or Nabi. Village homestay. | Mountain vehicle; Village homestay
+D Adi Kailash | Parvati Sarovar | Drive to Jolingkong for Adi Kailash, Parvati Sarovar and Gauri Kund. Return to Gunji. | Adi Kailash darshan; Parvati Sarovar
+D Om Parvat | The syllable in snow | Drive to Nabhidhang for Om Parvat and Kali temple at Kalapani. Return to Dharchula. | Om Parvat; Kalapani; Return to Dharchula
+D To Chaukori | Patal Bhuvaneshwar | Drive towards Chaukori, with the cave temple of Patal Bhuvaneshwar on the way if open. | Patal Bhuvaneshwar; Drive to Chaukori
+D Return to Kathgodam | Down from the hills | Drive to Kathgodam or Pantnagar for your onward journey. | Drive to Kathgodam; Departure transfer
+N An Inner Line Permit and a medical check are compulsory. Permits can be paused for weather.
+N You will be above 4,000 metres. Operators usually decline children under about 10 and older pilgrims who do not pass the medical check.
+N Stays at Gunji are simple homestays with shared facilities.
+N The route stops in the monsoon and closes in winter.
+N Om on Om Parvat shows only when the snow lies right and the cloud lifts.
+A kailash-mansarovar, kainchi-nainital, kedarnath-badrinath
+X Inner Line Permit assistance
+F {"rk":["north","himalayan"],"d":["shiva"],"diff":"moderate","s":["devotional","solo"],"th":["himalayan","offbeat"],"g":"ॐ","tag":""}
+
+@ kedarnath | Kedarnath Yatra | Kedarnath | Yatra | 4 | Uttarakhand | May, June, September, October | 1612438214708-f428a707dd4e | Kedarnath temple and its courtyard | 50% 45%
+T Guptkashi · Gaurikund · Kedarnath · Triyuginarayan
+M One temple, one climb, one long weekend.
+S For those with one week's leave and one shrine in mind. Up from the plains, a climb beside the Mandakini, a night under the peaks, and home.
+H One temple, <em>and the walk that earns it.</em>
+P Kedarnath stood when the flood of 2013 came down the valley. A great boulder stopped behind the temple and split the water around it. Pilgrims now bow to the boulder too.
+P This is the shortest honest way to do Kedarnath by road. It includes a night at the top, so you can see the temple in the evening and again before dawn.
+D Haridwar to Guptkashi | Up the valley | Early pickup from Haridwar or Dehradun and a full day's drive to Guptkashi through Devprayag and Rudraprayag. | Pickup; Devprayag sangam; Drive to Guptkashi
+D The climb | To Kedarnath | Shuttle to Gaurikund, then about 16 kilometres by foot, pony or palki. Evening aarti at the temple. | Shuttle to Gaurikund; Evening aarti; Stay at Kedarnath
+D Darshan and descent | Before sunrise | Early darshan, a visit to Bhairavnath above the temple, and the walk down. Overnight at Guptkashi. | Morning darshan; Bhairavnath; Descent
+D Triyuginarayan to Rishikesh | Where Shiva married | Visit Triyuginarayan, where Shiva and Parvati are said to have married, and drive to Rishikesh. | Triyuginarayan; Drive to Rishikesh
+D Departure | By the Ganga | A quiet morning by the river, then transfer to Dehradun airport or Haridwar station. | Free morning; Departure transfer
+N Yatra registration is compulsory for every pilgrim. We help you with it.
+N Kedarnath is above 3,500 metres. Anyone over 55, or with heart, lung or blood pressure trouble, should see a doctor before booking.
+N Rooms at Kedarnath are simple, whatever you pay.
+N Rain and landslides can close the road or the path.
+A kedarnath-badrinath, kedarnath-badrinath-helicopter, char-dham
+F {"rk":["north","himalayan"],"d":["shiva"],"diff":"moderate","s":["devotional","solo","family"],"th":["chardham","himalayan","jyotirlinga"],"g":"शि","tag":""}
+
+@ badrinath-hemkund | Badrinath, Hemkund & Valley of Flowers | Badrinath, Hemkund | & Valley of Flowers | 6 | Uttarakhand | July to September | 1729409141463-3dfbf786e756 | Badrinath under low cloud | 50% 65%
+T Ghangaria · Valley of Flowers · Hemkund Sahib · Badrinath
+M A lake beneath seven peaks, and a valley that flowers for ten weeks.
+S Above Govindghat the path divides. One way leads to a gurdwara beside a glacial lake, the other to a valley that fills with flowers when the rain comes.
+H Two paths from one village, <em>and both lead up.</em>
+P Hemkund Sahib stands beside a lake at more than 4,300 metres, ringed by seven peaks. Sikhs remember it as the place where Guru Gobind Singh meditated in an earlier life.
+P The Valley of Flowers opens around June and is at its best from mid July to the end of August. Badrinath, a short drive away, completes the journey.
+D Arrive Rishikesh | The river | Arrive at Dehradun or Haridwar and drive to Rishikesh. Evening aarti and a trek briefing. | Arrival transfer; Riverside aarti
+D To the Alaknanda valley | A long drive | Drive through the five sacred confluences to Pipalkoti or Govindghat. | Drive up the valley; The five prayags
+D To Ghangaria | Into the forest | Jeep to Pulna, then a walk of about 10 kilometres to Ghangaria. Ponies are available. | Jeep to Pulna; Walk to Ghangaria
+D Valley of Flowers | A day among blossoms | Walk into the national park. Return to Ghangaria by the closing time. | Park entry; Guided walk
+D Hemkund Sahib | The lake of snow | A steep climb of about 6 kilometres to the gurdwara and the lake. Langar and ardas, then back to Ghangaria. | Hemkund Sahib; Return to Ghangaria
+D Down and to Badrinath | Vishnu's seat | Walk down to Pulna and drive to Badrinath. Tapt Kund and evening aarti. | Walk to Pulna; Drive to Badrinath; Evening aarti
+D Return to Haridwar | Journey's end | Early darshan and a long drive down. Please book your onward travel for late night or the next day. | Morning darshan; Drive to Haridwar
+N This is a real trek with steep climbs. It is not suited to elders or to anyone with knee or heart trouble.
+N It is the monsoon. Landslides can close the road for hours or days.
+N You need good shoes, rain cover and warm layers.
+N Yatra registration is compulsory for Badrinath and Hemkund.
+A kedarnath-badrinath, haridwar-rishikesh, char-dham
+F {"rk":["north","himalayan"],"d":["vishnu","sikh"],"diff":"difficult","s":["solo","devotional"],"th":["himalayan","offbeat","chardham"],"g":"बद्री","tag":""}
+
+@ gaya-pind-daan | Gaya Pind Daan | Gaya | Pind Daan | 2 | Bihar | All year, and Pitru Paksha | 1679806893392-29f024308936 | The Mahabodhi temple at Bodh Gaya | 50% 45%
+T Vishnupad · Falgu · Akshayavat · Bodh Gaya
+M What you do for those who can no longer ask.
+S Gaya is where Hindus come to release their ancestors. Rama is said to have done it here for Dasharatha. The rite is simple, and very few people leave unmoved.
+H A debt you pay <em>on someone else's behalf.</em>
+P The pinda, a ball of rice or barley flour, is offered at the Falgu river, at Vishnu's footprint in the Vishnupad temple, and under the undying banyan at Akshayavat.
+P We know that most people who make this journey are carrying a loss. We keep the plan light, we stay close, and we leave you alone when you need it.
+D Arrive Gaya | Settling in | Arrive at Gaya or Patna. Meet the purohit who will guide your rites and go over names, gotra and what to bring. | Arrival transfer; Meeting with the purohit
+D The rites | Falgu, Vishnupad, Akshayavat | Pind daan in the morning at the three places your purohit advises. Rest in the afternoon. In the evening, if you wish, sit for a while at the Mahabodhi temple in Bodh Gaya. | Pind daan; Vishnupad darshan; Mahabodhi temple
+D Departure | Lighter than you came | Transfer to Gaya or Patna. | Departure transfer
+N Family customs differ. Tell us yours before you travel, so that the purohit can prepare.
+N Ask for the purohit's dakshina and the cost of samagri in writing. We include them in your quote.
+N During Pitru Paksha, usually in September, the city is full. Book early.
+N The Vishnupad temple admits Hindus only.
+A varanasi-prayagraj, buddhist, kashi
+X Purohit and samagri, as listed in your quote
+F {"rk":["east","north"],"d":["vishnu"],"diff":"easy","s":["family","devotional","elder"],"th":["offbeat"],"g":"गया","tag":""}
+
+@ sabarimala | Sabarimala Darshan | Sabarimala | Darshan | 2 | Kerala | Mid November to mid January, and monthly openings | 1710439672382-87cab6b75e15 | Pilgrims on the eighteen golden steps, Sabarimala | 50% 45%
+T Kochi · Pamba · Sannidhanam
+M Eighteen steps, after forty-one days.
+S The journey to Ayyappa begins at home, with forty-one days of discipline. The climb from Pamba is only the last of it. Everyone who makes it is called Swami.
+H The climb takes two hours. <em>The journey takes forty-one days.</em>
+P Before they come, pilgrims take the mala, wear black or blue, and live simply for forty-one days. They carry the irumudi, a cloth bundle of offerings, on the head. Only those who carry it climb the eighteen golden steps.
+P The temple opens for the Mandala and Makaravilakku season, from mid November to mid January, and for a few days at the start of each Malayalam month.
+D Arrive Kochi | Towards Pamba | Arrive at Kochi or Chengannur and drive towards the hills. Irumudi preparation at a temple on the way, if you need it. | Arrival transfer; Irumudi preparation
+D Sabarimala | The eighteen steps | Drive to Nilakkal and take the shuttle to Pamba. Bathe, then climb about five kilometres to the Sannidhanam. Darshan in your booked slot, then descend. | Shuttle to Pamba; Guided climb; Darshan
+D Departure | Home as Swami | Drive back to Kochi or Chengannur for your onward journey. | Drive to Kochi; Departure transfer
+N Darshan needs a booked slot, and the number of pilgrims each day is capped. We confirm your date only after the slot is booked.
+N Entry for women aged 10 to 50 is governed by temple custom and court orders. Please speak to us before you book.
+N The climb is steep. Dolis can be hired at Pamba for those who cannot walk.
+N Plastic is not allowed on the hill.
+A kerala, guruvayur-thrissur, madurai-rameswaram-kanyakumari
+X Help with the darshan slot booking
+F {"rk":["south"],"d":["ayyappa"],"diff":"moderate","s":["devotional","solo"],"th":["south"],"g":"അ","tag":""}
+
+@ sri-lanka | Sri Lanka Ramayana Yatra | Sri Lanka | Ramayana Yatra | 6 | Sri Lanka | December to April, July to September | 1742277296672-e39540d72f71 | A Murugan temple in Colombo | 50% 30%
+T Munneswaram · Koneswaram · Ashok Vatika · Nuwara Eliya
+M The other half of the story, on the island where it happened.
+S In India you walk the road that Rama took to the sea. Here you stand on the far shore, in the hills where Sita waited.
+H Every Ramayana journey stops at the sea. <em>This one crosses it.</em>
+P In the cool hills near Nuwara Eliya, a small temple to Sita stands beside a stream. Local tradition holds that this was Ashok Vatika, and that the marks in the rock are Hanuman's footprints.
+P On the east coast, Koneswaram looks out to sea from a cliff. Ravana is said to have worshipped there. These are places of living tradition, and we tell you which stories belong to scripture and which to the villages.
+D Arrive Colombo | Munneswaram | Arrive and drive north to Munneswaram near Chilaw, where Rama is said to have prayed to Shiva after the war. | Arrival transfer; Munneswaram temple
+D To Trincomalee | The temple on the cliff | Cross the island to Trincomalee. Evening darshan at Koneswaram on Swami Rock. | Drive to Trincomalee; Koneswaram darshan
+D To Kandy | The hill capital | Drive to Kandy. Evening visit to the Temple of the Tooth. | Drive to Kandy; Temple of the Tooth
+D To Nuwara Eliya | Hanuman at Ramboda | Climb through tea country, with a stop at the Hanuman temple at Ramboda. | Ramboda Hanuman temple; Tea country
+D Ashok Vatika | Where Sita waited | Seetha Amman temple, the gardens at Hakgala, and Divurumpola, where Sita is said to have taken her oath. | Seetha Amman temple; Hakgala; Divurumpola
+D To Colombo | Vibhishana at Kelaniya | Drive down to Colombo. Visit Kelaniya, linked with Vibhishana, and the Panchamukha Hanuman temple. | Kelaniya; Panchamukha Hanuman temple
+D Departure | Back across the water | Transfer to Colombo airport. | Departure transfer
+N Indian citizens need a passport and a travel authorisation. Check the rule again just before you travel.
+N Distances look short and take long. Most driving days are five to six hours.
+N The east coast is wettest from November to January.
+A ramayana, madurai-rameswaram-kanyakumari, nepal
+F {"rk":["south"],"d":["rama","hanuman","shiva"],"diff":"easy","s":["family","devotional","cultural","elder"],"th":["ramayana"],"g":"ල","tag":"International"}
+
+@ khatu-shyam | Khatu Shyam, Salasar & Mehandipur | Khatu Shyam, Salasar | & Mehandipur | 3 | Rajasthan | October to March | 1650450626017-c91d9382bbaf | Galtaji temple, Jaipur | 50% 50%
+T Jaipur · Khatu Shyam Ji · Salasar Balaji · Mehandipur Balaji
+M The one who stands by those who are losing.
+S Barbarika promised to fight for the side that was losing. Krishna asked for his head, and gave him his own name. People come to Khatu when nothing else has worked.
+H The god of <em>the losing side.</em>
+P Khatu Shyam is called the support of the defeated. His temple, a short drive from Jaipur, has become one of the most visited in Rajasthan.
+P The two Balaji temples are very different. Salasar is joyful, and Hanuman there wears a beard and moustache. Mehandipur is intense. People come to be freed from what troubles them, and it can be hard to watch.
+D Arrive Jaipur | Govind Dev Ji | Arrive at Jaipur. Evening aarti at Govind Dev Ji, the city's own Krishna. | Arrival transfer; Govind Dev Ji aarti
+D Khatu and Salasar | Shyam and Balaji | Drive to Khatu Shyam Ji for darshan, then on to Salasar Balaji. Overnight at Salasar. | Khatu Shyam darshan; Salasar Balaji
+D Back to Jaipur | Galtaji | Morning aarti at Salasar, then return to Jaipur. Visit the temples and springs of Galtaji. | Morning aarti; Galtaji
+D Mehandipur Balaji and departure | The healer | Drive to Mehandipur Balaji, about two hours away, and return to Jaipur for an evening departure. | Mehandipur Balaji; Departure transfer
+N At the Phalgun fair, in February or March, queues at Khatu can last many hours.
+N Young children and sensitive travellers may find Mehandipur distressing. You can skip it.
+N By custom, pilgrims do not carry prasad home from Mehandipur.
+A rajasthan, mathura, ayodhya-weekend
+F {"rk":["west","north"],"d":["krishna","hanuman"],"diff":"easy","s":["family","devotional","elder"],"th":["krishna","offbeat"],"g":"श्या","tag":""}
+
+@ ayodhya-weekend | Ayodhya Weekend | Ayodhya | Weekend | 2 | Uttar Pradesh | October to March | 1710523213193-36b3582a1037 | The spire of Hanuman Garhi, Ayodhya | 50% 40%
+T Ram Mandir · Hanuman Garhi · Kanak Bhawan · Saryu
+M Fly in on Friday. Be home by Sunday night.
+S Two nights in Rama's city. Long enough for the temple, the river and the lanes between them, and short enough to need no leave.
+H Rama's city, <em>in a weekend.</em>
+P Pilgrims ask Hanuman's permission before they see Rama. So the visit begins at Hanuman Garhi, up its steps, and only then goes to the Ram Mandir.
+P In the evening the Saryu is lined with lamps. It is the same river into which Rama is said to have walked at the end.
+D Arrive Ayodhya | The Saryu aarti | Arrive at Ayodhya, or at Lucknow and drive in. Evening aarti on the Saryu. | Arrival transfer; Saryu aarti
+D Darshan | Hanuman first, then Rama | Hanuman Garhi, then the Ram Mandir. Kanak Bhawan and Dashrath Mahal in the afternoon. Time for a second darshan in the evening. | Hanuman Garhi; Ram Mandir darshan; Kanak Bhawan
+D Departure | Nageshwarnath | Morning at Nageshwarnath and Ram Ki Paidi, then transfer. | Nageshwarnath; Departure transfer
+N Phones and bags are not allowed inside the Ram Mandir. Lockers are available.
+N Aarti passes are limited and issued by the temple trust. We can apply, but cannot promise them.
+N Ram Navami and Deepotsav are beautiful and very crowded.
+A kashi, varanasi-prayagraj, ramayana
+F {"rk":["north"],"d":["rama","hanuman"],"diff":"easy","s":["family","devotional","elder"],"th":["ramayana"],"g":"राम","tag":"Weekend"}
+
+@ ashtavinayak | Ashtavinayak Yatra | Ashtavinayak | Yatra | 2 | Maharashtra | All year | 1631556373338-52e31188effc | Ganesha, garlanded, in a carved wooden shrine | 50% 50%
+T Morgaon · Siddhatek · Theur · Ranjangaon · Ozar · Lenyadri · Mahad · Pali
+M Eight Ganeshas that nobody carved.
+S Eight temples around Pune hold eight forms of Ganesha. Each image is held to be swayambhu, self-formed. Together they make one vow.
+H Eight temples, <em>one vow.</em>
+P Tradition asks that you begin at Morgaon and return to it at the end, closing the circle. Many families now finish at Pali. Tell us which your family follows.
+P The temples are small, and most sit in farming villages. Only Lenyadri, in a hillside among Buddhist caves, asks for a climb.
+D Pune to Siddhatek | Three temples | Start from Pune. Mayureshwar at Morgaon, Siddhivinayak at Siddhatek and Chintamani at Theur. | Pickup from Pune; Morgaon; Siddhatek; Theur
+D Ranjangaon to Lenyadri | Three more | Mahaganapati at Ranjangaon, Vighnahar at Ozar and Girijatmaj at Lenyadri, with about 300 steps. | Ranjangaon; Ozar; Lenyadri
+D Mahad and Pali | The last two | Varadvinayak at Mahad and Ballaleshwar at Pali, then drive to Mumbai or Pune. | Mahad; Pali; Drop at Mumbai or Pune
+N Lenyadri has about 300 steps. Dolis are usually available for elders.
+N Sankashti Chaturthi and Ganesh Chaturthi are the busiest days.
+N We can pick up from Mumbai for a longer first day.
+A shirdi, pandharpur, jyotirlinga-mh
+F {"rk":["west"],"d":["ganesha"],"diff":"easy","s":["family","devotional","elder"],"th":["offbeat"],"g":"गं","tag":"Weekend"}
+
+@ pandharpur | Pandharpur, Tuljapur & Akkalkot | Pandharpur, Tuljapur | & Akkalkot | 3 | Maharashtra · Karnataka | October to March | 1671345642501-c278083ad77f | Temple at Pandharpur | 50% 45%
+T Vitthal Rukmini · Tulja Bhavani · Swami Samarth · Ganagapur
+M A god who was asked to wait, and has been standing since.
+S Vitthal came to see a devotee who was busy caring for his parents. The devotee threw him a brick to stand on and asked him to wait. He is still standing there.
+H He was asked to wait, <em>and he did.</em>
+P At Pandharpur you may touch the feet of the god, which few great temples allow. Every year lakhs of Warkaris walk here for weeks, singing the abhangs of Tukaram and Dnyaneshwar.
+P Nearby are Tulja Bhavani, the goddess of Shivaji's family, the samadhi of Swami Samarth at Akkalkot, and Ganagapur, beloved of the followers of Dattatreya.
+D Pune to Pandharpur | Vitthal | Pickup from Pune and drive to Pandharpur. Evening darshan of Vitthal and Rukmini, and time by the Chandrabhaga. | Pickup from Pune; Vitthal Rukmini darshan
+D Tuljapur and Akkalkot | The goddess and the saint | Darshan at Tulja Bhavani, then Swami Samarth at Akkalkot. Overnight at Solapur or Akkalkot. | Tulja Bhavani; Akkalkot
+D Ganagapur | Dattatreya | Drive to Ganagapur for darshan and the confluence of the Bhima and Amarja. Return to Solapur. | Ganagapur darshan; The sangam
+D Departure | Siddheshwar | Morning at the Siddheshwar temple in Solapur, then transfer to the station or drive to Pune. | Siddheshwar temple; Departure transfer
+N On Ashadhi and Kartiki Ekadashi the town receives lakhs of pilgrims. Rooms go months ahead.
+N The wait to touch the feet can be many hours. A shorter queue gives darshan from a distance.
+A shirdi, ashtavinayak, karnataka
+F {"rk":["west"],"d":["krishna","shakti","vishnu"],"diff":"easy","s":["family","devotional","elder"],"th":["krishna","shakti","offbeat"],"g":"वि","tag":""}
+
+@ arunachala | Arunachala & Kanchipuram | Arunachala | & Kanchipuram | 2 | Tamil Nadu | November to March, and full moons | 1567621345831-83b2ba3e35eb | The Annamalaiyar temple seen from Arunachala | 50% 55%
+T Ekambareswarar · Kamakshi · Annamalaiyar · Girivalam
+M The hill is the god. You walk around it barefoot.
+S At Tiruvannamalai the hill itself is Shiva, in his form as fire. On full-moon nights lakhs of people walk around it, fourteen kilometres, most of them barefoot.
+H The hill is not near the temple. <em>The hill is the temple.</em>
+P Ramana Maharshi came here at sixteen and never left. His ashram at the foot of the hill is still a place where people sit without speaking.
+P Kanchipuram, on the way from Chennai, holds the earth linga. So in two days you meet two of the five elements, earth and fire.
+D Chennai to Tiruvannamalai | Kanchipuram on the way | Pickup from Chennai. Ekambareswarar, Kamakshi Amman and Varadaraja Perumal at Kanchipuram, then on to Tiruvannamalai. | Pickup from Chennai; Kanchipuram temples
+D Arunachala | Temple, ashram, girivalam | Early darshan at Annamalaiyar. Quiet hours at Ramanasramam. In the evening, walk the 14 kilometres around the hill, or go by vehicle on other nights. | Annamalaiyar darshan; Ramanasramam; Girivalam
+D Return to Chennai | Journey's end | A last look at the hill at sunrise, then drive to Chennai. | Drive to Chennai; Departure transfer
+N Full-moon nights are the most powerful and the most crowded. Tell us if you want one.
+N The walk is on a paved road, and takes four to five hours.
+N At Karthigai Deepam, in November or December, rooms go months ahead.
+A tamil-nadu, tirupati, murugan
+F {"rk":["south"],"d":["shiva","shakti","vishnu"],"diff":"easy","s":["devotional","solo","cultural"],"th":["south"],"g":"அ","tag":"Weekend"}
+
+@ murugan | Six Abodes of Murugan | Six Abodes | of Murugan | 5 | Tamil Nadu | October to March | 1731268380695-a37c1ea13be2 | Painted temple tower in Tamil Nadu | 50% 40%
+T Thiruthani · Swamimalai · Palani · Thiruparankundram · Tiruchendur · Pazhamudircholai
+M Six hills and shores, and one young god with a spear.
+S Murugan is the god of the Tamils. Six places tell his life, from the boy who taught his own father to the warrior by the sea. Together they are the Arupadai Veedu.
+H Six homes, <em>one life.</em>
+P At Swamimalai the child explains the meaning of Om to Shiva. At Palani he gives up everything and stands on a hill with a staff. At Tiruchendur, beside the waves, he defeats the demon Surapadman. At Thiruparankundram he marries.
+P The six are spread over the whole of Tamil Nadu, and this route joins them with the least driving we can manage.
+D Chennai and Thiruthani | The hill of peace | Arrive at Chennai and drive to Thiruthani for darshan. Overnight in Chennai or nearby. | Arrival transfer; Thiruthani
+D To Kumbakonam | Swamimalai | Drive south to Kumbakonam. Evening darshan at Swamimalai. | Drive to Kumbakonam; Swamimalai
+D To Palani | The renouncer | Drive to Palani. Go up the hill by the steps, the winch or the rope car. Evening darshan. | Drive to Palani; Palani darshan
+D To Madurai | The wedding | Morning at Palani, then drive to Madurai. Evening darshan at Thiruparankundram, a temple cut into the rock. | Drive to Madurai; Thiruparankundram
+D Tiruchendur | The temple by the sea | A long day to the coast for Tiruchendur and a bathe in the sea and the Nazhi Kinaru well. Return to Madurai. | Tiruchendur darshan; Return to Madurai
+D Pazhamudircholai and departure | The grove | Morning at Pazhamudircholai in its forest above Madurai, and Meenakshi temple if time allows. Transfer to Madurai airport. | Pazhamudircholai; Departure transfer
+N Driving days are long, from five to seven hours.
+N At Thaipusam, in January or February, Palani receives lakhs of walking pilgrims.
+N Palani's rope car closes for maintenance at times.
+A tamil-nadu, madurai-rameswaram-kanyakumari, arunachala
+F {"rk":["south"],"d":["murugan"],"diff":"easy","s":["family","devotional","cultural"],"th":["south"],"g":"வேல்","tag":""}
+
+@ guruvayur-thrissur | Guruvayur & Thrissur | Guruvayur | & Thrissur | 2 | Kerala | September to March | 1713639980963-8c37e9906c1d | Caparisoned elephants at Thrissur | 50% 50%
+T Guruvayur · Mammiyur · Vadakkunnathan · Triprayar
+M The child Krishna of Kerala, seen before the lamps are changed.
+S At three in the morning the doors open at Guruvayur, and for a few minutes you see Krishna as the night left him. Kerala calls this temple the Dwarka of the south.
+H Three in the morning, <em>and nobody is sleepy.</em>
+P Guruvayurappan is a child here, woken, bathed, fed and sung to sleep each day. Families bring babies for their first rice and couples come to marry.
+P Thrissur, an hour away, is built around Vadakkunnathan, one of the finest wooden temples in Kerala, and the ground where the Pooram elephants gather each summer.
+D Kochi to Guruvayur | The evening lamps | Arrive at Kochi and drive to Guruvayur. Evening deeparadhana. | Arrival transfer; Evening darshan
+D Guruvayur and Thrissur | Nirmalyam | Nirmalyam darshan before dawn for those who wish. Mammiyur temple and the temple's elephant sanctuary. Afternoon at Vadakkunnathan in Thrissur. | Guruvayur darshan; Mammiyur; Elephant sanctuary; Vadakkunnathan
+D Triprayar and departure | Rama by the river | Triprayar, the Rama temple on the river, then drive to Kochi. | Triprayar; Departure transfer
+N The Guruvayur temple admits Hindus only. Men wear a mundu without a shirt, women a saree, skirt or churidar.
+N Queues are longest on weekends, Ekadashi and wedding days.
+N This pairs well with a few days in Kochi or the backwaters.
+A kerala, sabarimala, tamil-nadu
+F {"rk":["south"],"d":["krishna","shiva","rama"],"diff":"easy","s":["family","devotional","cultural","elder"],"th":["south","krishna"],"g":"ഗു","tag":"Weekend"}
+
+@ gujarat-mp-jyotirlingas | Gujarat & MP: Four Jyotirlingas | Four Jyotirlingas | Gujarat & Madhya Pradesh | 8 | Gujarat · Madhya Pradesh | October to March | 1768227160776-9e1a0e36ef43 | Boats below the ghats at Omkareshwar | 50% 50%
+T Nageshwar · Somnath · Mahakaleshwar · Omkareshwar
+M Four of the twelve, from the western sea to the Narmada.
+S A third of the twelve Jyotirlingas in nine days. From the shore at Somnath to an island in the Narmada, by way of Dwarka and Ujjain.
+H Four of the twelve, <em>in a single arc.</em>
+P Somnath was destroyed and rebuilt many times, and stands by the sea as if none of it had happened. Mahakaleshwar at Ujjain faces south, the direction of death, and its dawn aarti is offered with ash.
+P This is for those who feel called to the twelve but cannot give them fifteen days. These four can be the beginning.
+D Arrive Rajkot, drive to Dwarka | Krishna's city | Arrive at Rajkot or Jamnagar and drive to Dwarka. Evening aarti at Dwarkadhish. | Arrival transfer; Dwarkadhish aarti
+D Nageshwar and Bet Dwarka | The first Jyotirlinga | Darshan at Nageshwar, then the island of Bet Dwarka and Rukmini temple. | Nageshwar; Bet Dwarka; Rukmini temple
+D To Somnath | Along the coast | Drive down the coast by way of Porbandar. Evening aarti at Somnath. | Kirti Mandir, Porbandar; Somnath aarti
+D Somnath | The shrine eternal | Morning darshan, Triveni Sangam and Bhalka Tirth, where Krishna left his body. | Somnath darshan; Triveni Sangam; Bhalka Tirth
+D To Ahmedabad | Across Saurashtra | Drive or take the train to Ahmedabad. | Transfer to Ahmedabad
+D To Ujjain | Shiva's other city | Fly or take the train to Indore, then drive to Ujjain. Evening aarti by the Shipra. | Transfer to Ujjain; Shipra aarti
+D Ujjain | Mahakal | Bhasma aarti before dawn if passes are granted. Mahakaleshwar, Kal Bhairav and Harsiddhi. | Mahakaleshwar darshan; Kal Bhairav; Harsiddhi
+D Omkareshwar | The island in the Narmada | Drive to Omkareshwar. Darshan at Omkareshwar and Mamleshwar, and a boat around the island. | Omkareshwar; Mamleshwar; Boat on the Narmada
+D Departure | Indore | Drive to Indore airport. | Drive to Indore; Departure transfer
+N Bhasma aarti passes are limited and issued by the temple. We can apply, but cannot promise them.
+N The Ahmedabad to Indore sector is by air or train. Your quote will say which.
+A jyotirlinga, dwarka, ujjain
+F {"rk":["west","north"],"d":["shiva","krishna"],"diff":"easy","s":["devotional","family","cultural"],"th":["jyotirlinga","krishna"],"g":"ओं","tag":""}
+
+@ uttar-pradesh | Grand Uttar Pradesh Yatra | Grand | Uttar Pradesh Yatra | 9 | Uttar Pradesh | October to March | 1707938328097-4d3a7c8e46f9 | Prem Mandir lit at night, Vrindavan | 50% 50%
+T Mathura · Vrindavan · Naimisharanya · Ayodhya · Prayagraj · Varanasi
+M Krishna, Rama and Shiva, in one state and ten days.
+S Krishna was born at one end of this state, Rama in the middle of it, and Shiva never leaves the other end. Ten days, from the Yamuna to the Ganga.
+H Three gods, two rivers, <em>one road.</em>
+P Most families make these journeys one at a time, over many years. Put together, they tell a longer story. Play in Vrindavan, duty in Ayodhya, and letting go in Kashi.
+P The road also passes two places that most itineraries miss. Naimisharanya, the forest where the Puranas were first told, and Vindhyachal, the goddess's hill above the Ganga.
+D Delhi to Mathura | The birthplace | Pickup from Delhi and drive to Mathura. Krishna Janmabhoomi and the evening aarti at Vishram Ghat. | Pickup from Delhi; Janmabhoomi; Yamuna aarti
+D Vrindavan | Banke Bihari | Banke Bihari, Radha Raman, Nidhivan and Prem Mandir after dark. | Banke Bihari; Nidhivan; Prem Mandir
+D Govardhan and Barsana | The hill and Radha's village | Govardhan, Radha Kund and Barsana. | Govardhan; Radha Kund; Barsana
+D To Lucknow | Across the plains | Drive to Lucknow by the expressway. Evening at leisure. | Drive to Lucknow
+D Naimisharanya to Ayodhya | The forest of the sages | Visit Chakra Tirth at Naimisharanya, then drive to Ayodhya. Evening aarti on the Saryu. | Naimisharanya; Drive to Ayodhya; Saryu aarti
+D Ayodhya | Rama's city | Hanuman Garhi, the Ram Mandir and Kanak Bhawan. | Hanuman Garhi; Ram Mandir darshan; Kanak Bhawan
+D To Prayagraj | The Sangam | Drive to Prayagraj. Boat to the Triveni Sangam. | Drive to Prayagraj; Boat to the Sangam
+D Vindhyachal to Varanasi | The goddess's hill | Darshan at Vindhyavasini, then Varanasi for the evening Ganga aarti. | Vindhyavasini; Ganga aarti
+D Kashi | Sunrise to Sarnath | Sunrise boat, Kashi Vishwanath, Kal Bhairav and an afternoon at Sarnath. | Sunrise boat; Kashi Vishwanath; Sarnath
+D Departure | Varanasi | A last walk on the ghats, then transfer to Varanasi airport. | Departure transfer
+N Aarti passes are limited and issued by each temple. We can apply, but cannot promise them.
+N Dense fog in late December and January can delay roads and flights.
+A kashi, mathura, ayodhya-weekend
+F {"rk":["north"],"d":["krishna","rama","shiva","shakti"],"diff":"easy","s":["family","devotional","cultural","elder"],"th":["krishna","ramayana","jyotirlinga"],"g":"यू","tag":""}
+
+@ kainchi-nainital | Kainchi Dham & Nainital | Kainchi Dham | & Nainital | 3 | Uttarakhand · Kumaon | March to June, September to November | 1745647470220-9f4a1dbc144a | Orange temple domes in the hills near Nainital | 50% 70%
+T Kainchi Dham · Naina Devi · Hanuman Garhi · Golu Devta
+M A blanket, a smile, and very few words.
+S Neem Karoli Baba wore a blanket and said very little. People still cross the world to sit for an hour where he sat, in a small ashram beside a mountain stream.
+H He told people to love, feed and remember. <em>That was all.</em>
+P The ashram at Kainchi, founded in the 1960s, lies in a bend of the road between Nainital and Almora. It is simple, clean and quiet, and the best way to visit is to sit.
+P Nainital, close by, is a lake town with a goddess. Its temple stands where the eye of Sati is said to have fallen.
+D Arrive Nainital | The lake | Arrive at Kathgodam or Pantnagar and drive up to Nainital. Evening at the Naina Devi temple. | Arrival transfer; Naina Devi temple
+D Kainchi Dham | Sit for a while | Leave early to reach the ashram before the crowd. Time for darshan and silence. Return by way of Bhowali and Hanuman Garhi. | Kainchi Dham; Hanuman Garhi
+D Ghorakhal and the lakes | The god of justice | Golu Devta at Ghorakhal, hung with thousands of bells and handwritten petitions. Afternoon at Bhimtal and Naukuchiatal. | Golu Devta temple; Bhimtal; Naukuchiatal
+D Departure | Down from the hills | Transfer to Kathgodam or Pantnagar. | Departure transfer
+N Avoid 15 June, the ashram's foundation day, unless you want the crowd. Lakhs come.
+N Roads jam badly on summer weekends. Midweek is far better.
+N Photography is not allowed inside the ashram.
+A haridwar-rishikesh, adi-kailash, himachal
+F {"rk":["north","himalayan"],"d":["hanuman","shakti"],"diff":"easy","s":["family","solo","devotional","elder"],"th":["himalayan","offbeat"],"g":"नीम","tag":""}
