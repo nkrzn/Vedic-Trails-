@@ -5,8 +5,8 @@
 // ============================================================
 (function() {
   const tourId   = document.body.getAttribute('data-tour-id') || 'general';
-  const tourName = document.querySelector('.hero-title')?.textContent?.trim()
-                || document.querySelector('h1')?.textContent?.trim()
+  const tourName = document.querySelector('.hero-title')?.innerText?.replace(/\s+/g, ' ').trim()
+                || document.querySelector('h1')?.innerText?.replace(/\s+/g, ' ').trim()
                 || 'this journey';
   const tourPrice = document.querySelector('.booking-price')?.textContent?.trim() || '';
 
@@ -64,13 +64,11 @@
           <label>Preferred Travel Month</label>
           <select id="bf-month">
             <option value="">Select month</option>
-            <option>January 2026</option><option>February 2026</option>
-            <option>March 2026</option><option>April 2026</option>
-            <option>May 2026</option><option>June 2026</option>
-            <option>July 2026</option><option>August 2026</option>
-            <option>September 2026</option><option>October 2026</option>
-            <option>November 2026</option><option>December 2026</option>
-            <option>January 2027</option><option>Flexible</option>
+            ${Array.from({ length: 18 }, (_, i) => {
+              const now = new Date();
+              return '<option>' + new Date(now.getFullYear(), now.getMonth() + i, 1)
+                .toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }) + '</option>';
+            }).join('')}<option>Flexible</option>
           </select>
         </div>
         <div class="booking-field">
