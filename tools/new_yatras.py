@@ -65,7 +65,7 @@ for y in T:
     s = re.sub(r'<title>.*?</title>', f'<title>{e(title)}</title>', s, count=1)
     s = re.sub(r'\n<!-- vt-seo:start -->.*?<!-- vt-seo:end -->', '', s, flags=re.S)
     s = re.sub(r'<meta name="description" content="[^"]*">', lambda _: f'<meta name="description" content="{e(desc)}">', s, count=1)
-    s = s.replace('<body data-tour-id="mathura">', f'<body data-tour-id="{y["id"]}"' + ('' if p else ' data-enquiry="1"') + '>')
+    s = s.replace('<body data-tour-id="mathura">', f'<body data-tour-id="{y["id"]}"' + ('' if p and not enq else ' data-enquiry="1"') + '>')
     meta = [('Duration', nd), ('Region', y['region']), ('Best Season', y['season'])]
     hero = f'''<section class="hero has-photo">
   <img class="hero-photo" src="{U(y['img'],1600)}" srcset="{U(y['img'],900)} 900w, {U(y['img'],1600)} 1600w, {U(y['img'],2400)} 2400w" sizes="(max-width:900px) 100vw, 46vw" style="object-position:{y['pos']}" alt="{e(y['alt'])}" fetchpriority="high" />
@@ -154,11 +154,11 @@ for y in T:
       </div>
 ''' for a, b in facts) + f'''    </div>
 
-    <button class="booking-btn">{'Reserve This Journey' if p else 'Ask About This Yatra' if enq else 'Request a Quote'}</button>
+    <button class="booking-btn">{'Ask About This Yatra' if enq else 'Reserve This Journey' if p else 'Request a Quote'}</button>
 ''')
     from urllib.parse import quote
     s = re.sub(r'text=Hello[^"]*"', lambda _: 'text=' + quote(f"Hello, I'd like to know more about the {y['name']} yatra") + '"', s)
-    s = s.replace('No advance payment required to reserve.<br>Speak to our team first.', 'No payment to enquire.<br>Speak to our team first.' if not p else 'No advance payment required to reserve.<br>Speak to our team first.')
+    s = s.replace('No advance payment required to reserve.<br>Speak to our team first.', 'No payment to enquire.<br>Speak to our team first.' if enq or not p else 'No advance payment required to reserve.<br>Speak to our team first.')
     cards = ''.join(f'''        <a href="tour-{a}.html" class="also-card">
           <img class="also-card-photo" src="{U(short[a][1][6:],900)}" style="object-position:{pos[a]}" alt="" loading="lazy" />
           <div class="also-card-name">{short[a][0]}</div>
