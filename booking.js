@@ -78,7 +78,7 @@
         <div class="booking-field">
           <label>Travellers</label>
           <select id="bf-pax">
-            <option>1 person</option><option>2 people</option>
+            <option>1 person</option><option selected>2 people</option>
             <option>3 people</option><option>4 people</option>
             <option>5–8 people</option><option>9–16 people</option>
             <option>16+ (group)</option>
