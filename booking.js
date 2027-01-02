@@ -48,7 +48,7 @@
     <div id="bookingFormState">
       <div class="booking-dialog-eyebrow">${enquiry ? 'Ask About This Yatra' : 'Reserve This Journey'}</div>
       <h2 class="booking-dialog-title">${tourName}</h2>
-      <p class="booking-dialog-subtitle">${enquiry ? 'No payment now. Tell us your dates and group, and we will send you a written quote.' : 'No payment now. Our concierge will contact you within the hour to confirm dates, group size, and your preferences.'}</p>
+      <p class="booking-dialog-subtitle">${enquiry ? 'No payment now. Tell us your dates and group, and we will send you a written quote.' : 'No payment now. Our concierge will contact you within one working day to confirm dates, group size, and your preferences.'}</p>
 
       ${sankalpaBadge}
 
@@ -106,7 +106,7 @@
     <div class="booking-dialog-confirm" id="bookingConfirm">
       <div class="booking-dialog-confirm-glyph">ॐ</div>
       <h3 class="booking-dialog-confirm-title">${enquiry ? 'Your request is ready to send.' : 'Your reservation is received.'}</h3>
-      <p class="booking-dialog-confirm-body">${enquiry ? 'Please press send in the WhatsApp window that has opened. We will reply with dates and a written quote.' : 'Our pilgrimage concierge will reach you on WhatsApp within the hour. We look forward to walking this path with you.'}</p>
+      <p class="booking-dialog-confirm-body">${enquiry ? 'Please press send in the WhatsApp window that has opened. We will reply with dates and a written quote.' : 'Our pilgrimage concierge will reach you on WhatsApp within one working day. We look forward to walking this path with you.'}</p>
       <div class="booking-dialog-confirm-ref" id="bookingRef"></div>
     </div>
   `;

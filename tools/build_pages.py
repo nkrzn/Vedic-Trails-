@@ -17,6 +17,6 @@ for frag in sorted(glob.glob('tools/pages/[!_]*.html')):
     h = re.sub(r'<meta name="description" content="[^"]*"', f'<meta name="description" content="{meta["description"]}"', h)
     h = re.sub(r'<meta property="og:title" content="[^"]*"', f'<meta property="og:title" content="{meta["title"]} · Vedic Trails"', h)
     h = re.sub(r'<meta property="og:description" content="[^"]*"', f'<meta property="og:description" content="{meta["description"]}"', h)
-    h = h.replace('</style>\n</head>', CSS + '\n</style>\n</head>', 1)
+    i = h.rindex('</style>'); h = h[:i] + CSS + '\n' + h[i:]
     open(name, 'w').write(h + body + FOOT + '\n</body>\n</html>\n')
     print('built', name)

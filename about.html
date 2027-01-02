@@ -571,22 +571,17 @@ a { color: inherit; text-decoration: none; }
 .pg-cta{text-align:center;margin-top:4rem}
 .pg-cta a{display:inline-block;border:1px solid var(--gold);color:var(--navy);padding:1rem 2.2rem;border-radius:999px;font-family:system-ui,-apple-system,sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
 .pg-cta a:hover{background:var(--gold);color:var(--cream)}
-.vt-foot{background:var(--ink);color:rgba(244,236,216,.7);padding:4rem 2rem 2.5rem;font-family:system-ui,-apple-system,sans-serif;font-size:.82rem}
-.vt-foot-in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:2.5rem;justify-content:space-between}
-.vt-foot b{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:1.6rem;color:#FBF6EC;display:block;margin-bottom:.4rem}
-.vt-foot a{color:rgba(244,236,216,.8)} .vt-foot a:hover{color:var(--brass)}
-.vt-foot ul{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;align-items:center}
-.vt-foot-legal{max-width:1100px;margin:2.5rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(201,169,97,.2);font-size:.72rem;color:rgba(244,236,216,.45);line-height:1.7}
 @media(max-width:640px){.pg-hero{padding:5rem 1.25rem 3rem}.pg-body{padding:0 1.25rem 6rem;font-size:1.12rem}}
 
 </style>
 <style id="vt-brand">.vt-logo-mark{display:block;width:34px;height:34px}#vt-nav.over-dark .vt-logo-text{color:#FBF6EC}</style>
 <link rel="icon" type="image/svg+xml" href="/brand/vedic-trails-mark.svg" />
 <script defer src="/analytics.js"></script>
+<link rel="stylesheet" href="/footer.css">
 </head>
 <body>
 
-<nav id="vt-nav">
+<nav id="vt-nav" class="scrolled">
   <a href="/" class="vt-logo" aria-label="Vedic Trails Home"><img class="vt-logo-mark" src="/brand/vedic-trails-mark.svg" alt="" aria-hidden="true" width="34" height="34" /><span class="vt-logo-text">Vedic Trails</span></a>
   <ul class="vt-nav-links" role="list">
     <li><a href="journeys.html" class="vt-nav-item">
@@ -661,20 +656,50 @@ a { color: inherit; text-decoration: none; }
   <div class="pg-cta"><a href="https://wa.me/919920120186?text=I%20would%20like%20to%20plan%20a%20yatra" target="_blank" rel="noopener">Speak with our concierge</a></div>
 </section>
 
-<footer class="vt-foot">
-  <div class="vt-foot-in">
-    <div><b>Vedic Trails</b>Not just a tour. A path to higher consciousness.</div>
-    <ul>
-      <li><a href="journeys.html">All Yatras</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="faq.html">FAQs</a></li>
-      <li><a href="mailto:concierge@vedictrails.com">concierge@vedictrails.com</a></li>
-      <li><a href="https://wa.me/919920120186" target="_blank" rel="noopener">WhatsApp +91 99201 20186</a></li>
-    </ul>
+<footer class="vt-footer">
+  <div class="vt-footer-in">
+    <div>
+      <div class="vt-footer-name">Vedic Trails</div>
+      <p class="vt-footer-tag">Bharat. Walked with intention.</p>
+      <p class="vt-footer-text">India's premium sacred travel brand. Curated temple journeys, pilgrimages, and sacred circuits — designed for those who travel to arrive.</p>
+    </div>
+    <div>
+      <h4>Yatras</h4>
+      <ul>
+        <li><a href="tour-char-dham.html">Char Dham Yatra</a></li>
+        <li><a href="tour-jyotirlinga.html">12 Jyotirlingas</a></li>
+        <li><a href="tour-tirupati.html">Tirupati Darshan</a></li>
+        <li><a href="tour-tamil-nadu.html">South India Temples</a></li>
+        <li><a href="tour-krishna.html">Krishna Trail</a></li>
+        <li><a href="journeys.html">All Yatras</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Discover</h4>
+      <ul>
+        <li><a href="calendar.html">Sacred Calendar</a></li>
+        <li><a href="stories.html">Pilgrim Stories</a></li>
+        <li><a href="quiz.html">Find My Yatra</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="/#concierge">Concierge</a></li>
+        <li><a href="mailto:concierge@vedictrails.com">concierge@vedictrails.com</a></li>
+        <li><a href="tel:+912268818888">022 6881 8888</a></li>
+        <li><a href="https://wa.me/919920120186" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
   </div>
-  <div class="vt-foot-legal">
-    © 2026 Vedic Hospitality &amp; Travel Private Limited · CIN U52291MH2026PTC473006 · A-2, Floor 1, York House, Colaba, Mumbai, Maharashtra, India<br>
-    <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refund-policy.html">Cancellation &amp; Refunds</a>
+  <div class="vt-footer-end">
+    <div>© 2026 Vedic Hospitality &amp; Travel Private Limited</div>
+    <div class="vt-footer-legal">
+      <div class="vt-footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund-policy.html">Cancellation &amp; Refunds</a></div>
+      <p>CIN U52291MH2026PTC473006. A-2, Floor 1, York House, Colaba, Mumbai, Maharashtra, India</p>
+    </div>
   </div>
 </footer>
 <a href="https://wa.me/919920120186" class="whatsapp-float" aria-label="WhatsApp" target="_blank" rel="noopener" style="position:fixed;right:1.5rem;bottom:1.5rem;width:54px;height:54px;border-radius:50%;background:#1C2845;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(15,24,50,.25);z-index:90"><svg width="26" height="26" viewBox="0 0 24 24" fill="#C9A961"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></svg></a>
