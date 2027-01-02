@@ -87,6 +87,7 @@
           <label for="bf-notes">Anything we should know</label>
           <textarea id="bf-notes" placeholder="Dietary requirements, mobility considerations, special dates, or any questions…"></textarea>
         </div>
+        <input type="text" id="bf-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px" />
         <details class="booking-more">
           <summary>Add more, if you like</summary>
           <div>
@@ -110,13 +111,13 @@
           Call us now
         </a>
       </div>
-      <p class="booking-dialog-trust">${enquiry ? 'No payment to enquire.' : 'No payment required to reserve.'} We will call you to confirm every detail before proceeding.</p>
+      <p class="booking-dialog-trust">${enquiry ? 'No payment to enquire.' : 'No payment required to reserve.'} We will call you to confirm every detail before proceeding. We use your details only to answer you: see <a href="/privacy">Privacy</a>.</p>
     </div>
 
     <div class="booking-dialog-confirm" id="bookingConfirm">
       <div class="booking-dialog-confirm-glyph">ॐ</div>
-      <h3 class="booking-dialog-confirm-title">One more step: press send.</h3>
-      <p class="booking-dialog-confirm-body">Your request is written out in WhatsApp. It reaches us only when you press send there. A member of our team will then reply within one working day.</p>
+      <h3 class="booking-dialog-confirm-title" id="bookingDoneTitle">One more step: press send.</h3>
+      <p class="booking-dialog-confirm-body" id="bookingDoneText" aria-live="polite">Your request is written out in WhatsApp. It reaches us only when you press send there. A member of our team will then reply within one working day.</p>
       <a class="booking-dialog-submit booking-again" id="bookingAgain" target="_blank" rel="noopener">Open WhatsApp again</a>
       <div class="booking-dialog-confirm-ref" id="bookingRef"></div>
       <p class="booking-dialog-trust">WhatsApp did not open? Call us on <a href="tel:+919920120186">+91 99201 20186</a>.</p>
@@ -201,13 +202,18 @@
   }
   ['bf-name','bf-phone','bf-month','bf-pax','bf-level','bf-notes','bf-dates','bf-city','bf-budget'].forEach(id => document.getElementById(id)?.addEventListener('input', refreshWA));
 
+  // Saves the enquiry with us as well, so it is not lost if the guest never presses send in WhatsApp (api/lead.js)
+  const save = lead => fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead), keepalive: true })
+    .then(r => r.json()).then(d => d.saved === true).catch(() => false);
+
   // ── Submit ────────────────────────────────────────────────
   document.getElementById('bookingSubmit').addEventListener('click', () => {
     const name  = document.getElementById('bf-name')?.value.trim();
     const phone = document.getElementById('bf-phone')?.value.trim();
-    if (!name || !phone) {
+    const callable = (phone || '').replace(/\D/g, '').length >= 7;
+    if (!name || !callable) {
       document.getElementById('bf-name').style.borderColor = name ? '' : '#A8312A';
-      document.getElementById('bf-phone').style.borderColor = phone ? '' : '#A8312A';
+      document.getElementById('bf-phone').style.borderColor = callable ? '' : '#A8312A';
       return;
     }
 
@@ -232,6 +238,15 @@
     const waUrl = `https://wa.me/919920120186?text=${buildWAMessage(ref)}`;
     document.getElementById('bookingAgain').href = waUrl;
     window.open(waUrl, '_blank', 'noopener');
+
+    const val = id => document.getElementById(id)?.value.trim() || '';
+    save({ name, phone, yatra: tourName, when: [val('bf-month'), val('bf-dates')].filter(Boolean).join(', '), pax: val('bf-pax'), hotels: level() ? `${level().value}${askPrice() ? `, ${askPrice()}` : ''}` : '', city: val('bf-city'),
+      budget: val('bf-budget'), notes: val('bf-notes'), sankalpa: sankalpaNow(), from: window.vtSource?.() || '', ref, website: val('bf-website') }).then(ok => {
+      if (!ok) return; // the words already on screen stay true: only WhatsApp carries the request
+      document.getElementById('bookingDoneTitle').textContent = 'We have your request.';
+      document.getElementById('bookingDoneText').textContent = 'A member of our team will reply within one working day. To talk to us sooner, press send in WhatsApp, where your request is already written out.';
+      const line = document.getElementById('bookingSankalpaStatusText'); if (line) line.textContent = 'Request received · Ref: ' + ref;
+    });
 
     // Show confirmation
     document.getElementById('bookingFormState').style.display = 'none';

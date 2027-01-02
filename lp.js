@@ -15,6 +15,10 @@
     window.open('https://wa.me/919920120186?text=' + encodeURIComponent(text), '_blank', 'noopener');
     note.textContent = `Your request is written in WhatsApp. It reaches us only when you press send there. Your reference is ${ref}.`;
     note.classList.add('done');
+    // saved with us as well, so nothing is lost if the guest never presses send (api/lead.js)
+    fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true,
+      body: JSON.stringify({ name: name.value, phone: phone.value, yatra: document.body.dataset.name, when: when.value, from, ref, website: form.website.value }) })
+      .then(r => r.json()).then(d => { if (d.saved === true) note.textContent = `We have your request and will reply within one working day. Your reference is ${ref}. To talk sooner, press send in WhatsApp.`; }).catch(() => {});
     window.vtTrack?.('enquiry_submitted');
   });
 })();

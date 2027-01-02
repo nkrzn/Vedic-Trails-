@@ -179,8 +179,9 @@ for (const l of landing) {
 <label for="lp-name">Your name</label><input id="lp-name" name="name" autocomplete="name" required>
 <label for="lp-phone">Phone or WhatsApp</label><input id="lp-phone" name="tel" type="tel" autocomplete="tel" required>
 <label for="lp-when">When would you like to go?</label><input id="lp-when" name="when" placeholder="For example, second week of March">
+<input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
 <p class="lp-err" id="lpErr" role="alert" hidden>Please add your name and a phone number.</p>
-<button type="submit">Continue on WhatsApp</button><p class="lp-note" id="lpNote">Your words open in WhatsApp. Press send there and we will reply within one working day. No payment now.</p></form></div>
+<button type="submit">Continue on WhatsApp</button><p class="lp-note" id="lpNote" aria-live="polite">Your words open in WhatsApp. Press send there and we will reply within one working day. No payment now. We use your details only to answer you: see <a href="/privacy">Privacy</a>.</p></form></div>
 <img class="lp-photo" src="${y.photo}?w=1000&q=68&auto=format&fit=crop" srcset="${[480, 800, 1200, 1600].map(w => `${y.photo}?w=${w}&q=68&auto=format&fit=crop ${w}w`).join(', ')}" sizes="(min-width:901px) 48vw, 100vw" alt="${y.alt}" fetchpriority="high"></section>
 <section class="lp-why">${l.why.map(([a, b]) => `<div><h2>${esc(a)}</h2><p>${esc(b)}</p></div>`).join('')}</section>
 ${l.kumbh ? `<section class="lp-sec"><h2>Bathing dates, 2027</h2>${rd('content/kumbh-dates.html')}</section>` : ''}
