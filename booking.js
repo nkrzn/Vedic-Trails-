@@ -9,7 +9,7 @@
                 || document.querySelector('h1')?.innerText?.replace(/\s+/g, ' ').trim()
                 || 'this journey';
   const enquiry  = document.body.hasAttribute('data-enquiry'); // price on request
-  const levels   = [...document.querySelectorAll('.levels input')]; // Premium and Classic hotels, where a yatra has both
+  const levels   = [...document.querySelectorAll('.levels input')]; // Premium and Comfort hotels
   const level    = () => levels.find(l => l.checked);
   const cardPrice = enquiry ? '' : document.querySelector('.booking-price')?.textContent?.trim() || '';
   const askPrice = () => level() ? level().dataset.price.replace(/^On request$/, '') : cardPrice;
