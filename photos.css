@@ -23,3 +23,23 @@ html, body { padding-top:0; }
 
 /* Flight note under What's Included */
 .flight-note { margin-top:2rem; padding:1.2rem 1.4rem; background:rgba(184,146,74,.1); font-family:system-ui,-apple-system,'Segoe UI',sans-serif; font-size:1rem; line-height:1.65; color:#1C2845; max-width:720px; }
+
+/* Hotel levels in the booking card */
+.levels { border:0; padding:0; margin:0 0 .4rem; min-width:0; font-family:'Cormorant Garamond',Georgia,serif; font-variant-numeric:lining-nums; color:#1C2845; }
+.levels legend { padding:0; margin-bottom:.7rem; font-size:1.15rem; font-weight:500; }
+.level { position:relative; display:grid; grid-template-columns:1fr auto; gap:.1rem .8rem; align-items:baseline; padding:.85rem 1rem; margin-bottom:.6rem; border:1px solid rgba(184,148,85,.4); border-radius:3px; background:rgba(255,255,255,.5); cursor:pointer; transition:border-color .3s ease,background .3s ease; }
+.level:hover { border-color:#B89455; }
+.level input { position:absolute; opacity:0; width:1px; height:1px; }
+.level:has(input:checked) { border-color:#1C2845; background:#FFFCF5; box-shadow:inset 3px 0 0 #B89455; }
+.level:has(input:focus-visible) { outline:2px solid #B89455; outline-offset:2px; }
+.level-name { font-size:1.25rem; font-weight:600; line-height:1.3; }
+.level-price { font-size:1.25rem; font-weight:600; line-height:1.3; white-space:nowrap; }
+.level-price.ask { font-size:1.05rem; font-weight:400; font-style:italic; }
+.level-text { grid-column:1 / -1; font-size:1.02rem; line-height:1.35; color:rgba(28,40,69,.75); }
+.levels-same { font-size:1rem; font-style:italic; line-height:1.4; color:rgba(28,40,69,.7); margin:.2rem 0 0; }
+.booking-price, .booking-fact-value { font-variant-numeric:lining-nums; }
+/* with a hotel choice the card is tall, so the reserve button comes straight after it and the facts go last */
+.booking:has(.levels) { display:flex; flex-direction:column; }
+.booking:has(.levels) .booking-divider { margin:.9rem 0 1.1rem; }
+.booking:has(.levels) .booking-trust { order:1; }
+.booking:has(.levels) .booking-facts { order:2; margin:1.4rem 0 0; }

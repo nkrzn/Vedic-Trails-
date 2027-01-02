@@ -22,7 +22,7 @@ def fmt(n):
     if head: parts.insert(0, head)
     return ','.join(parts) + ',' + tail  # Indian grouping: 1,24,999
 REF = re.compile(r"tour-([a-z-]+)\.html|data-circuit=\"([a-z-]+)\"|^\s*'([a-z-]+)'\s*:\s*\{|\"id\":\"([a-z-]+)\"")
-PRICE = re.compile(r'₹(\d{2},\d{3}|\d,\d\d,\d{3})(?!\s*[–-]\s*₹)')
+PRICE = re.compile(r'₹(\d{1,2},\d{3}|\d,\d\d,\d{3})(?!\s*[–-]\s*₹)')
 DUR = re.compile(r'\d+N\s*·\s*\d+D')
 PRICE_CTX = re.compile(r'price|Price|From|"p[d]?":|priceFrom|/ person|offers|og:|twitter:|<title>|description')
 def slug_for(lines, i, own):
@@ -40,6 +40,7 @@ def process(path, write):
     lines = open(path).read().split('\n'); changes = []
     for i, line in enumerate(lines):
         if not (PRICE.search(line) or DUR.search(line)): continue
+        if 'level-price' in line or 'data-price' in line: continue  # tools/levels.py owns these
         if '–' in line and line.count('₹') >= 2: continue  # range labels
         # same-line attribution: JSON objects with many tours per line
         def attribute(pos):
@@ -58,7 +59,7 @@ def process(path, write):
                 return after[0] if after else best[1]
             return slug_for(lines, i, own)
         def rp(m):
-            if int(m.group(1).replace(',', '')) < 10000: return m.group(0)
+            if int(m.group(1).replace(',', '')) < 10000 and not re.search(r'(From |"pd":"|booking-price">|value price"><em>|"price": ?"?)$', line[:m.start()]): return m.group(0)
             if not PRICE_CTX.search(line) and 'also-card' not in line and 'tour-card' not in line: return m.group(0)
             s = attribute(m.start())
             if not s or not Y[s]['from_price_inr']: return m.group(0)
