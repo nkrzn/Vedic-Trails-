@@ -3,7 +3,7 @@
 //   node build.mjs            build
 //   node build.mjs --config   also write the old-address redirects into vercel.json
 // Words and prices live in the pages, yatras.csv and content/. Addresses, titles, keywords: content/yatras.txt.
-import fs from 'node:fs'; import path from 'node:path';
+import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto';
 const rd = f => fs.readFileSync(f, 'utf8'), site = JSON.parse(rd('content/site.json')), D = site.domain;
 const esc = s => s.replace(/&(?!#?\w+;)/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const plain = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&rsquo;/g, '’').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–').replace(/&nbsp;/g, ' ').replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
@@ -199,7 +199,13 @@ ${l.kumbh ? `<section class="lp-sec"><h2>Bathing dates, 2027</h2>${rd('content/k
 }
 
 // ── Files the pages use ───────────────────────────────────────
-for (const f of fs.readdirSync('.').filter(f => /\.(css|js)$/.test(f))) fs.writeFileSync('dist/' + f, relink(rd(f)).replace(/__(GA4|ADS|ADS_LABEL)__/g, (_, k) => site[{ GA4: 'ga4', ADS: 'googleAds', ADS_LABEL: 'googleAdsLabel' }[k]]));
+const IDS = { GA4: 'ga4', ADS: 'googleAds', ADS_LABEL: 'googleAdsLabel' }, tag = {};
+const ASSET = /(["'])\/([\w-]+\.(?:css|js))(?:\?v=\w+)?\1/g, versioned = s => s.replace(ASSET, (m, q, f) => tag[f] ? `${q}/${f}?v=${tag[f]}${q}` : m);
+// Each design file is asked for with a tag made from its contents. Phones may keep it for a month, and a change still shows at once.
+const assets = fs.readdirSync('.').filter(f => /\.(css|js)$/.test(f)).map(f => [f, relink(rd(f)).replace(/__(GA4|ADS|ADS_LABEL)__/g, (_, k) => site[IDS[k]])]);
+const calls = ([f, s]) => [...s.matchAll(ASSET)].some(m => assets.some(a => a[0] === m[2])); // files that load others are tagged last
+for (const [f, s] of [...assets.filter(a => !calls(a)), ...assets.filter(calls)]) { const t = versioned(s); tag[f] = createHash('sha256').update(t).digest('hex').slice(0, 10); fs.writeFileSync('dist/' + f, t); }
+for (const o of out) { o[1] = versioned(o[1]); fs.writeFileSync(path.join('dist', (o[0] || 'index') + '.html'), o[1]); }
 for (const d of ['brand', 'og']) fs.cpSync(d, 'dist/' + d, { recursive: true });
 const listed = out.filter(o => o[2]).map(o => o[0]).sort();
 fs.writeFileSync('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map(u => `  <url><loc>${D}/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
@@ -215,6 +221,7 @@ if (!!site.launched === (V.headers || []).some(h => JSON.stringify(h).includes('
 fs.writeFileSync('dist/_redirects', V.redirects.filter(r => !r.source.includes('(')).flatMap(r => [r.source, ...(/^\/tour-/.test(r.source) ? [r.source + '.html'] : [])].map(u => `${u} ${r.destination} ${r.permanent ? 301 : 302}`))
   .concat('/vedic-trails-homepage* / 301', '/vedic-trails-atlas* /sacred-geography 301').join('\n') + '\n');
 fs.writeFileSync('dist/_headers', site.launched ? 'https://:project.workers.dev/*\n  X-Robots-Tag: noindex\nhttps://:version.:project.workers.dev/*\n  X-Robots-Tag: noindex\n' : '/*\n  X-Robots-Tag: noindex, nofollow\n');
+fs.appendFileSync('dist/_headers', ['/*.css', '/*.js'].map(p => `${p}\n  ! Cache-Control\n  Cache-Control: public, max-age=2592000\n`).join('') + '/brand/*\n  ! Cache-Control\n  Cache-Control: public, max-age=3600\n');
 const ok = new Set(out.map(o => '/' + o[0])), T = new Map(), bad = [], inbound = new Map();
 for (const [u, s, l] of out) {
   const t = grab(s, /<title>([\s\S]*?)<\/title>/), d = grab(s, /name="description" content="([^"]*)"/);
@@ -222,9 +229,10 @@ for (const [u, s, l] of out) {
   if (!d || l && (plain(d).length < 60 || plain(d).length > 170)) bad.push(`description ${plain(d).length} characters: /${u}`);
   if (plain(t).length > 65) bad.push(`title ${plain(t).length} characters: /${u}`);
   if ((s.replace(/<script[\s\S]*?<\/script>/g, '').match(/<h1\b/g) || []).length !== 1) bad.push('not exactly one h1: /' + u);
+  for (const m of s.matchAll(/(?:src|href)="(\/[\w-]+\.(?:css|js))"/g)) bad.push(`no version tag on ${m[1]} on /${u}`);
   if (/\.html["'`]/.test(s)) bad.push('old link on /' + u + ' ' + s.match(/.{40}\.html["'`]/)?.[0]);
   for (const m of s.replace(/<script[\s\S]*?<\/script>/g, '').matchAll(/href="([^"]*)"/g)) {
-    const h = m[1]; if (/^(https?:|mailto:|tel:|#)/.test(h) || /\.(css|svg|js|webp)$/.test(h)) continue;
+    const h = m[1]; if (/^(https?:|mailto:|tel:|#)/.test(h) || /\.(css|svg|js|webp)(\?v=\w+)?$/.test(h)) continue;
     const p = h.split(/[#?]/)[0]; if (!p.startsWith('/')) bad.push(`link "${h}" on /${u}`); else if (!ok.has(p)) bad.push(`dead link ${h} on /${u}`); else if (p !== '/' + u) inbound.set(p, (inbound.get(p) || 0) + 1);
   }
 }
