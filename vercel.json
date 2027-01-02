@@ -1,12 +1,311 @@
 {
+  "framework": null,
+  "buildCommand": "node build.mjs",
+  "installCommand": "",
+  "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/vedic-trails-homepage-v20", "destination": "/", "permanent": true },
-    { "source": "/vedic-trails-homepage(.*)", "destination": "/", "permanent": true },
-    { "source": "/vedic-trails-atlas(.*)", "destination": "/sacred-geography", "permanent": true }
+    {
+      "source": "/vedic-trails-homepage-v20",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vedic-trails-homepage(.*)",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vedic-trails-atlas(.*)",
+      "destination": "/sacred-geography",
+      "permanent": true
+    },
+    {
+      "source": "/tour-adi-kailash",
+      "destination": "/journeys/adi-kailash-om-parvat",
+      "permanent": true
+    },
+    {
+      "source": "/tour-amarnath",
+      "destination": "/journeys/amarnath-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-amritsar",
+      "destination": "/journeys/amritsar-golden-temple",
+      "permanent": true
+    },
+    {
+      "source": "/tour-andhra",
+      "destination": "/circuits/tirupati-srisailam-lepakshi",
+      "permanent": true
+    },
+    {
+      "source": "/tour-ardh-kumbh-haridwar",
+      "destination": "/festivals/haridwar-ardh-kumbh-2027",
+      "permanent": true
+    },
+    {
+      "source": "/tour-arunachala",
+      "destination": "/journeys/tiruvannamalai-kanchipuram",
+      "permanent": true
+    },
+    {
+      "source": "/tour-ashtavinayak",
+      "destination": "/circuits/ashtavinayak-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-ayodhya-weekend",
+      "destination": "/journeys/ayodhya-ram-mandir",
+      "permanent": true
+    },
+    {
+      "source": "/tour-badrinath-hemkund",
+      "destination": "/journeys/badrinath-hemkund-sahib",
+      "permanent": true
+    },
+    {
+      "source": "/tour-bengal",
+      "destination": "/circuits/bengal-shakti-temples",
+      "permanent": true
+    },
+    {
+      "source": "/tour-buddhist",
+      "destination": "/circuits/buddhist-circuit",
+      "permanent": true
+    },
+    {
+      "source": "/tour-char-dham",
+      "destination": "/journeys/char-dham-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-char-dham-helicopter",
+      "destination": "/journeys/char-dham-yatra-by-helicopter",
+      "permanent": true
+    },
+    {
+      "source": "/tour-dwarka",
+      "destination": "/journeys/dwarka-somnath",
+      "permanent": true
+    },
+    {
+      "source": "/tour-gaya-pind-daan",
+      "destination": "/journeys/gaya-pind-daan",
+      "permanent": true
+    },
+    {
+      "source": "/tour-gujarat-mp-jyotirlingas",
+      "destination": "/circuits/gujarat-madhya-pradesh-jyotirlinga",
+      "permanent": true
+    },
+    {
+      "source": "/tour-guruvayur-thrissur",
+      "destination": "/journeys/guruvayur",
+      "permanent": true
+    },
+    {
+      "source": "/tour-haridwar-rishikesh",
+      "destination": "/journeys/haridwar-rishikesh",
+      "permanent": true
+    },
+    {
+      "source": "/tour-himachal",
+      "destination": "/circuits/himachal-devi-darshan",
+      "permanent": true
+    },
+    {
+      "source": "/tour-jyotirlinga",
+      "destination": "/circuits/12-jyotirlinga-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-jyotirlinga-mh",
+      "destination": "/circuits/maharashtra-jyotirlinga",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kailash-mansarovar",
+      "destination": "/journeys/kailash-mansarovar-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kainchi-nainital",
+      "destination": "/journeys/kainchi-dham-nainital",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kamakhya",
+      "destination": "/journeys/kamakhya-temple",
+      "permanent": true
+    },
+    {
+      "source": "/tour-karnataka",
+      "destination": "/circuits/karnataka-temple-tour",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kashi",
+      "destination": "/journeys/varanasi-ayodhya",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kedarnath",
+      "destination": "/journeys/kedarnath-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kedarnath-badrinath",
+      "destination": "/journeys/kedarnath-badrinath-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kedarnath-badrinath-helicopter",
+      "destination": "/journeys/kedarnath-badrinath-by-helicopter",
+      "permanent": true
+    },
+    {
+      "source": "/tour-kerala",
+      "destination": "/circuits/kerala-temple-tour",
+      "permanent": true
+    },
+    {
+      "source": "/tour-khatu-shyam",
+      "destination": "/journeys/khatu-shyam-salasar-balaji",
+      "permanent": true
+    },
+    {
+      "source": "/tour-krishna",
+      "destination": "/circuits/krishna-trail",
+      "permanent": true
+    },
+    {
+      "source": "/tour-madurai-rameswaram-kanyakumari",
+      "destination": "/journeys/madurai-rameswaram-kanyakumari",
+      "permanent": true
+    },
+    {
+      "source": "/tour-mathura",
+      "destination": "/journeys/mathura-vrindavan",
+      "permanent": true
+    },
+    {
+      "source": "/tour-murugan",
+      "destination": "/circuits/arupadai-veedu-murugan-temples",
+      "permanent": true
+    },
+    {
+      "source": "/tour-nashik-kumbh",
+      "destination": "/festivals/nashik-kumbh-mela-2027",
+      "permanent": true
+    },
+    {
+      "source": "/tour-nepal",
+      "destination": "/journeys/nepal-pashupatinath-muktinath",
+      "permanent": true
+    },
+    {
+      "source": "/tour-pandharpur",
+      "destination": "/circuits/pandharpur-tuljapur-akkalkot",
+      "permanent": true
+    },
+    {
+      "source": "/tour-puri-konark",
+      "destination": "/journeys/puri-konark-bhubaneswar",
+      "permanent": true
+    },
+    {
+      "source": "/tour-puri-rameswaram",
+      "destination": "/circuits/puri-rameswaram-dwarka",
+      "permanent": true
+    },
+    {
+      "source": "/tour-rajasthan",
+      "destination": "/circuits/rajasthan-temple-tour",
+      "permanent": true
+    },
+    {
+      "source": "/tour-ramayana",
+      "destination": "/circuits/ramayana-trail",
+      "permanent": true
+    },
+    {
+      "source": "/tour-sabarimala",
+      "destination": "/journeys/sabarimala-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-shakti",
+      "destination": "/circuits/shakti-peeth-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-shirdi",
+      "destination": "/journeys/shirdi-nashik",
+      "permanent": true
+    },
+    {
+      "source": "/tour-sri-lanka",
+      "destination": "/circuits/sri-lanka-ramayana-tour",
+      "permanent": true
+    },
+    {
+      "source": "/tour-tamil-nadu",
+      "destination": "/circuits/tamil-nadu-temple-tour",
+      "permanent": true
+    },
+    {
+      "source": "/tour-tirupati",
+      "destination": "/journeys/tirupati-balaji",
+      "permanent": true
+    },
+    {
+      "source": "/tour-ujjain",
+      "destination": "/journeys/ujjain-omkareshwar",
+      "permanent": true
+    },
+    {
+      "source": "/tour-uttar-pradesh",
+      "destination": "/circuits/uttar-pradesh-pilgrimage",
+      "permanent": true
+    },
+    {
+      "source": "/tour-vaishno-devi",
+      "destination": "/journeys/vaishno-devi-yatra",
+      "permanent": true
+    },
+    {
+      "source": "/tour-vaishno-devi-amritsar",
+      "destination": "/journeys/vaishno-devi-amritsar",
+      "permanent": true
+    },
+    {
+      "source": "/tour-varanasi-prayagraj",
+      "destination": "/journeys/varanasi-prayagraj",
+      "permanent": true
+    },
+    {
+      "source": "/destinations",
+      "destination": "/guides",
+      "permanent": false
+    },
+    {
+      "source": "/offers",
+      "destination": "/journeys",
+      "permanent": false
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }

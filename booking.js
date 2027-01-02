@@ -52,15 +52,15 @@
 
       <div class="booking-form" id="bookingForm">
         <div class="booking-field">
-          <label>Your Name</label>
+          <label for="bf-name">Your Name</label>
           <input type="text" id="bf-name" placeholder="Full name" autocomplete="name" required />
         </div>
         <div class="booking-field">
-          <label>Phone / WhatsApp</label>
+          <label for="bf-phone">Phone / WhatsApp</label>
           <input type="tel" id="bf-phone" placeholder="+91 98765 43210" autocomplete="tel" required />
         </div>
         <div class="booking-field">
-          <label>Preferred Travel Month</label>
+          <label for="bf-month">Preferred Travel Month</label>
           <select id="bf-month">
             <option value="">Select month</option>
             ${Array.from({ length: 18 }, (_, i) => {
@@ -71,7 +71,7 @@
           </select>
         </div>
         <div class="booking-field">
-          <label>Travellers</label>
+          <label for="bf-pax">Travellers</label>
           <select id="bf-pax">
             <option>1 person</option><option selected>2 people</option>
             <option>3 people</option><option>4 people</option>
@@ -80,13 +80,21 @@
           </select>
         </div>
         ${levels.length ? `<div class="booking-field full">
-          <label>Hotels</label>
+          <label for="bf-level">Hotels</label>
           <select id="bf-level">${levels.map(l => `<option value="${l.value}"${l.checked ? ' selected' : ''}>${l.value}, ${l.closest('.level').querySelector('.level-text').textContent} (${l.dataset.price}${/₹/.test(l.dataset.price) ? ' per person' : ''})</option>`).join('')}</select>
         </div>` : ''}
         <div class="booking-field full">
-          <label>Anything we should know</label>
+          <label for="bf-notes">Anything we should know</label>
           <textarea id="bf-notes" placeholder="Dietary requirements, mobility considerations, special dates, or any questions…"></textarea>
         </div>
+        <details class="booking-more">
+          <summary>Add more, if you like</summary>
+          <div>
+            <div class="booking-field"><label for="bf-dates">Exact dates</label><input type="text" id="bf-dates" placeholder="12 to 16 March" /></div>
+            <div class="booking-field"><label for="bf-city">Travelling from</label><input type="text" id="bf-city" placeholder="City" autocomplete="address-level2" /></div>
+            <div class="booking-field"><label for="bf-budget">Budget per person</label><input type="text" id="bf-budget" inputmode="numeric" placeholder="₹" /></div>
+          </div>
+        </details>
       </div>
 
       <div class="booking-dialog-divider"></div>
@@ -140,6 +148,8 @@
   window.addEventListener('pageshow', followCard); // a browser may bring back an earlier choice
 
   // ── Open / Close ──────────────────────────────────────────
+  let sent = false, begun = false;
+  dialog.addEventListener('input', () => { if (!begun) { begun = true; window.vtTrack?.('enquiry_started'); } });
   function openDialog() {
     const intention = sankalpaNow();
     document.getElementById('dialogSankalpaText').textContent = `"${intention}"`;
@@ -151,6 +161,7 @@
     setTimeout(() => document.getElementById('bf-name')?.focus(), 500);
   }
   function closeDialog() {
+    if (begun && !sent && dialog.classList.contains('open')) window.vtTrack?.('enquiry_abandoned');
     overlay.classList.remove('open');
     dialog.classList.remove('open');
     document.body.style.overflow = '';
@@ -175,9 +186,12 @@
     const month = document.getElementById('bf-month')?.value || 'Flexible';
     const pax   = document.getElementById('bf-pax')?.value   || '2';
     const notes = document.getElementById('bf-notes')?.value || '';
+    const more = [['Dates', 'bf-dates'], ['Travelling from', 'bf-city'], ['Budget per person', 'bf-budget']]
+      .map(([k, id]) => [k, document.getElementById(id)?.value.trim()]).filter(x => x[1]).map(([k, v]) => `\n${k}: ${v}`).join('');
+    const from = ref && window.vtSource?.() ? `\nFound you through: ${window.vtSource()}` : '';
     const sankalpa = sankalpaNow() ? `\nSankalpa: "${sankalpaNow()}"` : '';
 
-    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}${ref ? `\nReference: ${ref}` : ''}\n\nPlease contact me to confirm.`;
+    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${more}${notes ? `\nNotes: ${notes}` : ''}${ref ? `\nReference: ${ref}` : ''}${from}\n\nPlease contact me to confirm.`;
     return encodeURIComponent(msg);
   }
 
@@ -185,7 +199,7 @@
     const wa = document.getElementById('bookingWA');
     if (wa) wa.href = `https://wa.me/919920120186?text=${buildWAMessage()}`;
   }
-  ['bf-name','bf-phone','bf-month','bf-pax','bf-level','bf-notes'].forEach(id => document.getElementById(id)?.addEventListener('input', refreshWA));
+  ['bf-name','bf-phone','bf-month','bf-pax','bf-level','bf-notes','bf-dates','bf-city','bf-budget'].forEach(id => document.getElementById(id)?.addEventListener('input', refreshWA));
 
   // ── Submit ────────────────────────────────────────────────
   document.getElementById('bookingSubmit').addEventListener('click', () => {
@@ -213,6 +227,7 @@
       ts: Date.now()
     }));
 
+    sent = true;
     // Open WhatsApp with pre-filled message (primary handoff)
     const waUrl = `https://wa.me/919920120186?text=${buildWAMessage(ref)}`;
     document.getElementById('bookingAgain').href = waUrl;

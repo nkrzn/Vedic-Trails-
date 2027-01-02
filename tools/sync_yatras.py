@@ -59,7 +59,7 @@ def process(path, write):
                 return after[0] if after else best[1]
             return slug_for(lines, i, own)
         def rp(m):
-            if int(m.group(1).replace(',', '')) < 10000 and not re.search(r'(From |"pd":"|booking-price">|value price"><em>|"price": ?"?)$', line[:m.start()]): return m.group(0)
+            if int(m.group(1).replace(',', '')) < 10000 and not re.search(r'(From |"pd":"|booking-price">|value price"><em>|"price": ?"?|price(?:From)?: .)$', line[:m.start()]): return m.group(0)
             if not PRICE_CTX.search(line) and 'also-card' not in line and 'tour-card' not in line: return m.group(0)
             s = attribute(m.start())
             if not s or not Y[s]['from_price_inr']: return m.group(0)
