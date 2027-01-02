@@ -27,7 +27,7 @@ for r in csv.DictReader(open('yatras.csv', encoding='utf8')):
         c, p = r['comfort_inr'], r['premium_inr']; low = [int(x) for x in (c, p) if x]
         assert (r['from_price_inr'] or '0') == str(min(low, default=0)), ('from price is not the lower one', i)
         assert not (c and p) or int(p) > int(c), ('Premium must cost more than Comfort', i)
-        pick = 'Premium' if p or not c else 'Comfort'
+        pick = 'Comfort' if c or not p else 'Premium'
         where = ' where there are any' if i in LODGE else ''
         pt, ct, own = OWN.get(i, ('4-star or heritage hotels' + where, '3-star hotels' + where, None))
         if i in LODGE and i not in ('andhra', 'nepal'): pt, ct = '4-star or the best hotels on the route', '3-star or good simple hotels'
