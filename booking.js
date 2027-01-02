@@ -114,6 +114,11 @@
   document.body.appendChild(overlay);
   document.body.appendChild(dialog);
 
+  // Month and traveller menus in the site's design (menu.js)
+  const menus = document.createElement('script');
+  menus.src = '/menu.js';
+  document.body.appendChild(menus);
+
   // ── Open / Close ──────────────────────────────────────────
   function openDialog() {
     overlay.classList.add('open');
