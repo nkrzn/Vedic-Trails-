@@ -12,7 +12,6 @@ OWN = {'tirupati': ('Best category of guest house on Tirumala hill', 'Standard g
                     'in a guest house on Tirumala hill: the best category on Premium, standard on Comfort'),
        'kailash-mansarovar': ('4-star hotels in Kathmandu', '3-star hotels in Kathmandu',
                     'in Kathmandu hotels, 4-star on Premium and 3-star on Comfort, and the same simple guesthouses in Tibet on both')}
-GROUP = {'kailash-mansarovar', 'char-dham-helicopter', 'kedarnath-badrinath-helicopter'}  # seats sold one by one, not a shared car
 KUMBH = {'ardh-kumbh-haridwar', 'nashik-kumbh'}
 def inr(n):
     if not n: return 'On request'
@@ -32,7 +31,7 @@ for r in csv.DictReader(open('yatras.csv', encoding='utf8')):
         where = ' where there are any' if i in LODGE else ''
         pt, ct, own = OWN.get(i, ('4-star or heritage hotels' + where, '3-star hotels' + where, None))
         if i in LODGE and i not in ('andhra', 'nepal'): pt, ct = '4-star or the best hotels on the route', '3-star or good simple hotels'
-        basis = '' if i in GROUP else ' Prices are per person for four people travelling together. Fewer people in the car cost more.'
+        basis = ' Prices are per person on twin sharing.'
         if i in KUMBH: basis += ' The main bathing dates cost more and are quoted separately.'
         row = lambda name, price, text: f'''      <label class="level">
         <input type="radio" name="level" value="{name}" data-price="{inr(price)}"{' checked' if name == pick else ''}>
