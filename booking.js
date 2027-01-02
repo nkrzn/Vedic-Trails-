@@ -128,8 +128,19 @@
 
   // The choice on the page and the choice in the form are one choice
   const levelSelect = document.getElementById('bf-level');
-  levels.forEach(l => l.addEventListener('change', () => { levelSelect.value = l.value; levelSelect.dispatchEvent(new Event('change')); refreshWA(); }));
-  levelSelect?.addEventListener('input', () => { levels.forEach(l => { l.checked = l.value === levelSelect.value; }); });
+  // and the big price on the card follows it. "Starting From" is only true of the lower price.
+  const bigPrice = document.querySelector('.booking-price');
+  const bigLabel = document.querySelector('.booking-eyebrow');
+  const showPrice = () => {
+    if (!level() || !bigPrice) return;
+    bigPrice.textContent = level().dataset.price;
+    if (bigLabel) bigLabel.textContent = level().value === 'Comfort' ? 'Starting From' : `${level().value} Price`;
+  };
+  const followCard = () => { if (!level()) return; levelSelect.value = level().value; levelSelect.dispatchEvent(new Event('change')); showPrice(); refreshWA(); };
+  bigPrice?.setAttribute('aria-live', 'polite');
+  levels.forEach(l => l.addEventListener('change', followCard));
+  levelSelect?.addEventListener('input', () => { levels.forEach(l => { l.checked = l.value === levelSelect.value; }); showPrice(); });
+  window.addEventListener('pageshow', followCard); // a browser may bring back an earlier choice
 
   // ── Open / Close ──────────────────────────────────────────
   function openDialog() {
