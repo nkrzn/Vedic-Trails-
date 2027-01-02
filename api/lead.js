@@ -1,5 +1,5 @@
 // Receives an enquiry from the website and sends it to an email inbox and to the Notion leads database.
-// Keys live only in Vercel (Settings > Environment Variables), never in this folder:
+// Keys live only in the host's settings (Cloudflare: Settings > Variables and Secrets), never in this folder:
 //   RESEND_API_KEY, LEAD_TO (the inbox), NOTION_TOKEN, NOTION_LEADS (the database's data source id), optional LEAD_FROM
 // With no keys set it answers { saved: false } and the website carries on with WhatsApp alone.
 const FIELDS = [['name', 'Name', 80], ['phone', 'Phone', 30], ['yatra', 'Yatra', 120], ['when', 'Travel dates', 120], ['pax', 'Travellers', 30], ['hotels', 'Hotels', 30], ['city', 'Travelling from', 80],
@@ -26,17 +26,24 @@ const notion = (lead, env) => {
   return post('https://api.notion.com/v1/pages', env.NOTION_TOKEN, { parent: { type: 'data_source_id', data_source_id: env.NOTION_LEADS }, properties }, { 'Notion-Version': '2025-09-03' });
 };
 
-export default async function handler(req, res) {
-  res.setHeader('Cache-Control', 'no-store');
-  if (req.method !== 'POST') return res.status(405).json({ saved: false });
-  let from = ''; try { from = new URL(req.headers.origin).host; } catch {}
-  if (from !== req.headers.host || Number(req.headers['content-length'] || 0) > 8000) return res.status(403).json({ saved: false }); // only our own pages
-  if (req.body?.website) return res.status(200).json({ saved: true }); // a hidden box that only robots fill in
-  const lead = read(req.body); if (!lead) return res.status(400).json({ saved: false });
-  const env = process.env, jobs = [];
+// One set of rules for both hosts: returns [status, saved]
+export async function take({ method, origin, host, length, body }, env) {
+  if (method !== 'POST') return [405, false];
+  let from = ''; try { from = new URL(origin).host; } catch {}
+  if (from !== host || Number(length || 0) > 8000) return [403, false]; // only our own pages
+  if (body?.website) return [200, true]; // a hidden box that only robots fill in
+  const lead = read(body); if (!lead) return [400, false];
+  const jobs = [];
   if (env.RESEND_API_KEY && env.LEAD_TO) jobs.push(email(lead, env));
   if (env.NOTION_TOKEN && env.NOTION_LEADS) jobs.push(notion(lead, env));
   const done = await Promise.allSettled(jobs);
   done.filter(d => d.status === 'rejected').forEach(d => console.error('lead', lead.ref, d.reason.message));
-  return res.status(200).json({ saved: done.some(d => d.status === 'fulfilled') });
+  return [200, done.some(d => d.status === 'fulfilled')];
+}
+
+// Vercel. On Cloudflare, cloudflare/worker.js calls take() instead.
+export default async function handler(req, res) {
+  const [status, saved] = await take({ method: req.method, origin: req.headers.origin, host: req.headers.host, length: req.headers['content-length'], body: req.body }, process.env);
+  res.setHeader('Cache-Control', 'no-store');
+  return res.status(status).json({ saved });
 }

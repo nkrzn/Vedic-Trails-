@@ -1,0 +1,9 @@
+{
+  // Cloudflare hosting, free plan. Build command: node build.mjs   Deploy command: npx wrangler deploy
+  "name": "vedic-trails",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true, // values typed in the Cloudflare dashboard are kept on each publish
+  "observability": { "enabled": true },
+  "assets": { "directory": "./dist", "binding": "ASSETS", "html_handling": "drop-trailing-slash", "not_found_handling": "404-page", "run_worker_first": ["/api/*"] }
+}

@@ -211,6 +211,10 @@ const V = JSON.parse(rd('vercel.json')), want = by.map(y => ({ source: '/tour-' 
 if (process.argv.includes('--config')) { V.redirects = [...V.redirects.filter(r => !/^\/(tour-|destinations|offers)/.test(r.source)), ...want]; fs.writeFileSync('vercel.json', JSON.stringify(V, null, 2) + '\n'); }
 for (const w of want) if (!V.redirects.some(r => r.source === w.source && r.destination === w.destination)) fail('vercel.json has no redirect for ' + w.source + '. Run node build.mjs --config');
 if (!!site.launched === (V.headers || []).some(h => JSON.stringify(h).includes('noindex'))) fail('content/site.json and vercel.json disagree about being launched');
+// Cloudflare reads the same rules from these two files (an old link may come with or without .html)
+fs.writeFileSync('dist/_redirects', V.redirects.filter(r => !r.source.includes('(')).flatMap(r => [r.source, ...(/^\/tour-/.test(r.source) ? [r.source + '.html'] : [])].map(u => `${u} ${r.destination} ${r.permanent ? 301 : 302}`))
+  .concat('/vedic-trails-homepage* / 301', '/vedic-trails-atlas* /sacred-geography 301').join('\n') + '\n');
+fs.writeFileSync('dist/_headers', site.launched ? 'https://:project.workers.dev/*\n  X-Robots-Tag: noindex\nhttps://:version.:project.workers.dev/*\n  X-Robots-Tag: noindex\n' : '/*\n  X-Robots-Tag: noindex, nofollow\n');
 const ok = new Set(out.map(o => '/' + o[0])), T = new Map(), bad = [], inbound = new Map();
 for (const [u, s, l] of out) {
   const t = grab(s, /<title>([\s\S]*?)<\/title>/), d = grab(s, /name="description" content="([^"]*)"/);
