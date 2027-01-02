@@ -32,7 +32,7 @@ def slug_for(lines, i, own):
         refs = [ALIAS.get(r, r) for r in refs if ALIAS.get(r, r) in Y]
         if refs:
             return refs[-1] if j != i else None
-        if j < i and ('<a ' in lines[j] or 'class="tour-card' in lines[j] or 'card' in lines[j] and '<div class=' in lines[j] and j < i - 0 and 'card-' not in lines[j]):
+        if j < i and ('<a ' in lines[j] or 'class="tour-card"' in lines[j] or 'card' in lines[j] and '<div class=' in lines[j] and j < i - 0 and 'card-' not in lines[j]):
             return own  # reached the start of an unlinked card: not ours to attribute
     return own
 def process(path, write):
