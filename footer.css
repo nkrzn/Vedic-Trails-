@@ -7,7 +7,7 @@
 .vt-footer-name { font-size:2.1rem; font-weight:500; line-height:2.1rem; color:#F7F1E5; margin-bottom:1.1rem; }
 .vt-footer-tag { font-style:italic; font-size:1.3rem; line-height:1.4; color:#D4AE5F; margin-bottom:1rem; }
 .vt-footer-text { font-size:1.14rem; line-height:1.6; color:rgba(247,241,229,.72); max-width:23rem; }
-.vt-footer h4 { font-family:inherit; font-size:1.4rem; font-weight:500; line-height:2.1rem; letter-spacing:normal; text-transform:none; color:#D4AE5F; margin-bottom:1.1rem; }
+.vt-footer h3 { font-family:inherit; font-size:1.4rem; font-weight:500; line-height:2.1rem; letter-spacing:normal; text-transform:none; color:#D4AE5F; margin-bottom:1.1rem; }
 .vt-footer ul { list-style:none; }
 .vt-footer li { margin-bottom:.55rem; }
 .vt-footer li::before { content:none; }

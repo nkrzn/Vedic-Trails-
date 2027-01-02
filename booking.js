@@ -52,15 +52,15 @@
 
       <div class="booking-form" id="bookingForm">
         <div class="booking-field">
-          <label>Your Name</label>
+          <label for="bf-name">Your Name</label>
           <input type="text" id="bf-name" placeholder="Full name" autocomplete="name" required />
         </div>
         <div class="booking-field">
-          <label>Phone / WhatsApp</label>
+          <label for="bf-phone">Phone / WhatsApp</label>
           <input type="tel" id="bf-phone" placeholder="+91 98765 43210" autocomplete="tel" required />
         </div>
         <div class="booking-field">
-          <label>Preferred Travel Month</label>
+          <label for="bf-month">Preferred Travel Month</label>
           <select id="bf-month">
             <option value="">Select month</option>
             ${Array.from({ length: 18 }, (_, i) => {
@@ -71,7 +71,7 @@
           </select>
         </div>
         <div class="booking-field">
-          <label>Travellers</label>
+          <label for="bf-pax">Travellers</label>
           <select id="bf-pax">
             <option>1 person</option><option selected>2 people</option>
             <option>3 people</option><option>4 people</option>
@@ -80,13 +80,22 @@
           </select>
         </div>
         ${levels.length ? `<div class="booking-field full">
-          <label>Hotels</label>
+          <label for="bf-level">Hotels</label>
           <select id="bf-level">${levels.map(l => `<option value="${l.value}"${l.checked ? ' selected' : ''}>${l.value}, ${l.closest('.level').querySelector('.level-text').textContent} (${l.dataset.price}${/₹/.test(l.dataset.price) ? ' per person' : ''})</option>`).join('')}</select>
         </div>` : ''}
         <div class="booking-field full">
-          <label>Anything we should know</label>
+          <label for="bf-notes">Anything we should know</label>
           <textarea id="bf-notes" placeholder="Dietary requirements, mobility considerations, special dates, or any questions…"></textarea>
         </div>
+        <input type="text" id="bf-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px" />
+        <details class="booking-more">
+          <summary>Add more, if you like</summary>
+          <div>
+            <div class="booking-field"><label for="bf-dates">Exact dates</label><input type="text" id="bf-dates" placeholder="12 to 16 March" /></div>
+            <div class="booking-field"><label for="bf-city">Travelling from</label><input type="text" id="bf-city" placeholder="City" autocomplete="address-level2" /></div>
+            <div class="booking-field"><label for="bf-budget">Budget per person</label><input type="text" id="bf-budget" inputmode="numeric" placeholder="₹" /></div>
+          </div>
+        </details>
       </div>
 
       <div class="booking-dialog-divider"></div>
@@ -102,13 +111,13 @@
           Call us now
         </a>
       </div>
-      <p class="booking-dialog-trust">${enquiry ? 'No payment to enquire.' : 'No payment required to reserve.'} We will call you to confirm every detail before proceeding.</p>
+      <p class="booking-dialog-trust">${enquiry ? 'No payment to enquire.' : 'No payment required to reserve.'} We will call you to confirm every detail before proceeding. We use your details only to answer you: see <a href="/privacy">Privacy</a>.</p>
     </div>
 
     <div class="booking-dialog-confirm" id="bookingConfirm">
       <div class="booking-dialog-confirm-glyph">ॐ</div>
-      <h3 class="booking-dialog-confirm-title">One more step: press send.</h3>
-      <p class="booking-dialog-confirm-body">Your request is written out in WhatsApp. It reaches us only when you press send there. A member of our team will then reply within one working day.</p>
+      <h3 class="booking-dialog-confirm-title" id="bookingDoneTitle">One more step: press send.</h3>
+      <p class="booking-dialog-confirm-body" id="bookingDoneText" aria-live="polite">Your request is written out in WhatsApp. It reaches us only when you press send there. A member of our team will then reply within one working day.</p>
       <a class="booking-dialog-submit booking-again" id="bookingAgain" target="_blank" rel="noopener">Open WhatsApp again</a>
       <div class="booking-dialog-confirm-ref" id="bookingRef"></div>
       <p class="booking-dialog-trust">WhatsApp did not open? Call us on <a href="tel:+919920120186">+91 99201 20186</a>.</p>
@@ -140,6 +149,8 @@
   window.addEventListener('pageshow', followCard); // a browser may bring back an earlier choice
 
   // ── Open / Close ──────────────────────────────────────────
+  let sent = false, begun = false;
+  dialog.addEventListener('input', () => { if (!begun) { begun = true; window.vtTrack?.('enquiry_started'); } });
   function openDialog() {
     const intention = sankalpaNow();
     document.getElementById('dialogSankalpaText').textContent = `"${intention}"`;
@@ -151,6 +162,7 @@
     setTimeout(() => document.getElementById('bf-name')?.focus(), 500);
   }
   function closeDialog() {
+    if (begun && !sent && dialog.classList.contains('open')) window.vtTrack?.('enquiry_abandoned');
     overlay.classList.remove('open');
     dialog.classList.remove('open');
     document.body.style.overflow = '';
@@ -175,9 +187,12 @@
     const month = document.getElementById('bf-month')?.value || 'Flexible';
     const pax   = document.getElementById('bf-pax')?.value   || '2';
     const notes = document.getElementById('bf-notes')?.value || '';
+    const more = [['Dates', 'bf-dates'], ['Travelling from', 'bf-city'], ['Budget per person', 'bf-budget']]
+      .map(([k, id]) => [k, document.getElementById(id)?.value.trim()]).filter(x => x[1]).map(([k, v]) => `\n${k}: ${v}`).join('');
+    const from = ref && window.vtSource?.() ? `\nFound you through: ${window.vtSource()}` : '';
     const sankalpa = sankalpaNow() ? `\nSankalpa: "${sankalpaNow()}"` : '';
 
-    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}${ref ? `\nReference: ${ref}` : ''}\n\nPlease contact me to confirm.`;
+    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${more}${notes ? `\nNotes: ${notes}` : ''}${ref ? `\nReference: ${ref}` : ''}${from}\n\nPlease contact me to confirm.`;
     return encodeURIComponent(msg);
   }
 
@@ -185,15 +200,20 @@
     const wa = document.getElementById('bookingWA');
     if (wa) wa.href = `https://wa.me/919920120186?text=${buildWAMessage()}`;
   }
-  ['bf-name','bf-phone','bf-month','bf-pax','bf-level','bf-notes'].forEach(id => document.getElementById(id)?.addEventListener('input', refreshWA));
+  ['bf-name','bf-phone','bf-month','bf-pax','bf-level','bf-notes','bf-dates','bf-city','bf-budget'].forEach(id => document.getElementById(id)?.addEventListener('input', refreshWA));
+
+  // Saves the enquiry with us as well, so it is not lost if the guest never presses send in WhatsApp (api/lead.js)
+  const save = lead => fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead), keepalive: true })
+    .then(r => r.json()).then(d => d.saved === true).catch(() => false);
 
   // ── Submit ────────────────────────────────────────────────
   document.getElementById('bookingSubmit').addEventListener('click', () => {
     const name  = document.getElementById('bf-name')?.value.trim();
     const phone = document.getElementById('bf-phone')?.value.trim();
-    if (!name || !phone) {
+    const callable = (phone || '').replace(/\D/g, '').length >= 7;
+    if (!name || !callable) {
       document.getElementById('bf-name').style.borderColor = name ? '' : '#A8312A';
-      document.getElementById('bf-phone').style.borderColor = phone ? '' : '#A8312A';
+      document.getElementById('bf-phone').style.borderColor = callable ? '' : '#A8312A';
       return;
     }
 
@@ -213,10 +233,20 @@
       ts: Date.now()
     }));
 
+    sent = true;
     // Open WhatsApp with pre-filled message (primary handoff)
     const waUrl = `https://wa.me/919920120186?text=${buildWAMessage(ref)}`;
     document.getElementById('bookingAgain').href = waUrl;
     window.open(waUrl, '_blank', 'noopener');
+
+    const val = id => document.getElementById(id)?.value.trim() || '';
+    save({ name, phone, yatra: tourName, when: [val('bf-month'), val('bf-dates')].filter(Boolean).join(', '), pax: val('bf-pax'), hotels: level() ? `${level().value}${askPrice() ? `, ${askPrice()}` : ''}` : '', city: val('bf-city'),
+      budget: val('bf-budget'), notes: val('bf-notes'), sankalpa: sankalpaNow(), from: window.vtSource?.() || '', ref, website: val('bf-website') }).then(ok => {
+      if (!ok) return; // the words already on screen stay true: only WhatsApp carries the request
+      document.getElementById('bookingDoneTitle').textContent = 'We have your request.';
+      document.getElementById('bookingDoneText').textContent = 'A member of our team will reply within one working day. To talk to us sooner, press send in WhatsApp, where your request is already written out.';
+      const line = document.getElementById('bookingSankalpaStatusText'); if (line) line.textContent = 'Request received · Ref: ' + ref;
+    });
 
     // Show confirmation
     document.getElementById('bookingFormState').style.display = 'none';
