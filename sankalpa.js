@@ -23,7 +23,7 @@
 
   function showConfirm(label) {
     if (confirmBox && confirmText) {
-      confirmText.innerHTML = '<strong>Your sankalpa is set</strong>Your intention will be carried to the temple. Our concierge will offer it at the morning aarti on your behalf.';
+      confirmText.innerHTML = '<strong>Your sankalpa is set</strong>We will add it to your request when you reserve, and share it with your guide.';
       confirmBox.classList.add('show');
     }
     if (bookingStatus && bookingStatusText) {
