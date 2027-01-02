@@ -112,9 +112,11 @@
 
     <div class="booking-dialog-confirm" id="bookingConfirm">
       <div class="booking-dialog-confirm-glyph">ॐ</div>
-      <h3 class="booking-dialog-confirm-title">${enquiry ? 'Your request is ready to send.' : 'Your reservation is received.'}</h3>
-      <p class="booking-dialog-confirm-body">${enquiry ? 'Please press send in the WhatsApp window that has opened. We will reply with dates and a written quote.' : 'Our pilgrimage concierge will reach you on WhatsApp within one working day. We look forward to walking this path with you.'}</p>
+      <h3 class="booking-dialog-confirm-title">One more step: press send.</h3>
+      <p class="booking-dialog-confirm-body">Your request is written out in WhatsApp. It reaches us only when you press send there. A member of our team will then reply within one working day.</p>
+      <a class="booking-dialog-submit booking-again" id="bookingAgain" target="_blank" rel="noopener">Open WhatsApp again</a>
       <div class="booking-dialog-confirm-ref" id="bookingRef"></div>
+      <p class="booking-dialog-trust">WhatsApp did not open? Call us on <a href="tel:+919920120186">+91 99201 20186</a>.</p>
     </div>
   `;
 
@@ -168,7 +170,7 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDialog(); });
 
   // ── Update WhatsApp link dynamically ─────────────────────
-  function buildWAMessage() {
+  function buildWAMessage(ref = '') {
     const name  = document.getElementById('bf-name')?.value  || '';
     const phone = document.getElementById('bf-phone')?.value || '';
     const month = document.getElementById('bf-month')?.value || 'Flexible';
@@ -176,7 +178,7 @@
     const notes = document.getElementById('bf-notes')?.value || '';
     const sankalpa = sankalpaTxt ? `\nSankalpa: "${sankalpaTxt}"` : '';
 
-    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}\n\nPlease contact me to confirm.`;
+    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}${ref ? `\nReference: ${ref}` : ''}\n\nPlease contact me to confirm.`;
     return encodeURIComponent(msg);
   }
 
@@ -213,7 +215,8 @@
     }));
 
     // Open WhatsApp with pre-filled message (primary handoff)
-    const waUrl = `https://wa.me/919920120186?text=${buildWAMessage()}`;
+    const waUrl = `https://wa.me/919920120186?text=${buildWAMessage(ref)}`;
+    document.getElementById('bookingAgain').href = waUrl;
     window.open(waUrl, '_blank', 'noopener');
 
     // Show confirmation
@@ -225,7 +228,7 @@
     if (statusEl) {
       statusEl.classList.add('show');
       const textEl = document.getElementById('bookingSankalpaStatusText');
-      if (textEl) textEl.textContent = 'Reservation requested · Ref: ' + ref;
+      if (textEl) textEl.textContent = 'Request written in WhatsApp · Ref: ' + ref;
     }
   });
 
