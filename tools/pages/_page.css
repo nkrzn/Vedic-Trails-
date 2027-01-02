@@ -30,3 +30,7 @@
 .pg-cta a{display:inline-block;border:1px solid var(--gold);color:var(--navy);padding:1rem 2.2rem;border-radius:999px;font-family:system-ui,-apple-system,sans-serif;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
 .pg-cta a:hover{background:var(--gold);color:var(--cream)}
 @media(max-width:640px){.pg-hero{padding:5rem 1.25rem 3rem}.pg-body{padding:0 1.25rem 6rem;font-size:1.12rem}}
+
+.nf-links{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:center;margin-top:2.2rem!important}
+.nf-links a{color:inherit;text-underline-offset:.3em}
+.nf-links .nf-main{background:#1C2845;color:#FBF6EC;text-decoration:none;padding:.9rem 1.9rem;border-radius:2px;font-style:normal}

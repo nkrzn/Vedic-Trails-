@@ -17,6 +17,7 @@ for frag in sorted(glob.glob('tools/pages/[!_]*.html')):
     h = re.sub(r'<meta name="description" content="[^"]*"', f'<meta name="description" content="{meta["description"]}"', h)
     h = re.sub(r'<meta property="og:title" content="[^"]*"', f'<meta property="og:title" content="{meta["title"]} · Vedic Trails"', h)
     h = re.sub(r'<meta property="og:description" content="[^"]*"', f'<meta property="og:description" content="{meta["description"]}"', h)
+    if name == '404.html': h = h.replace('<head>', '<head>\n<base href="/">', 1)  # shown at any address, so links start from the top
     i = h.rindex('</style>'); h = h[:i] + CSS + '\n' + h[i:]
     open(name, 'w').write(h + body + FOOT + '\n</body>\n</html>\n')
     print('built', name)

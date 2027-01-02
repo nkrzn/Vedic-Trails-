@@ -60,3 +60,11 @@ html, body { padding-top:0; }
 /* After the form: the request is only sent from WhatsApp, so offer the way back to it */
 .booking-again { display:block; text-align:center; text-decoration:none; max-width:22rem; margin:1.4rem auto; }
 .booking-dialog-confirm .booking-dialog-trust a { color:inherit; }
+
+/* Very narrow phones */
+@media (max-width:900px) { body .main { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:360px) {
+  .main .section-title, .main .day-title { overflow-wrap:break-word; }
+  .main .section-title { font-size:2.1rem; }
+  .main .booking { padding-left:1.2rem; padding-right:1.2rem; }
+}
