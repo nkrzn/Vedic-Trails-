@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROO
 DOMAIN = 'https://vedictrails.com'
 OG_IMG = DOMAIN + '/og/vedic-trails.jpg'
 Y = {r['slug']: r for r in csv.DictReader(open('yatras.csv'))}
-EXCLUDE = set()  # pages to keep out of sitemap
+EXCLUDE = {'404.html'}  # pages to keep out of sitemap
 ORG = {"@type": "TravelAgency", "@id": DOMAIN + "/#org", "name": "Vedic Trails",
        "legalName": "Vedic Hospitality & Travel Private Limited", "url": DOMAIN + "/",
        "logo": OG_IMG, "image": OG_IMG, "email": "concierge@vedictrails.com", "telephone": "+91-99201-20186",
