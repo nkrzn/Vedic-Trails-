@@ -1706,6 +1706,10 @@ body {
     font-size: 0.85rem;
   }
 </style>
+<style id="sg-under-header">/* the opening photo runs up behind the see-through header */
+.sg-hero{margin-top:-76px;min-height:calc(92vh + 76px)}
+@media (max-width:900px){.sg-hero{padding-top:76px}.sg-hero-inner{padding:5rem 0 4rem}}
+</style>
 <style id="vt-brand">.vt-logo-mark{display:block;width:34px;height:34px}#vt-nav.over-dark .vt-logo-text{color:#FBF6EC}</style>
 <link rel="icon" type="image/svg+xml" href="/brand/vedic-trails-mark.svg" />
 <script defer src="/analytics.js"></script>
@@ -1714,7 +1718,7 @@ body {
 <body>
 
 <!-- SITEWIDE NAV -->
-<nav id="vt-nav" class="scrolled">
+<nav id="vt-nav" class="scrolled nav-over-hero">
   <a href="/" class="vt-logo" aria-label="Vedic Trails Home"><img class="vt-logo-mark" src="/brand/vedic-trails-mark.svg" alt="" aria-hidden="true" width="34" height="34" /><span class="vt-logo-text">Vedic Trails</span></a>
   <ul class="vt-nav-links" role="list">
     <li><a href="journeys.html" class="vt-nav-item">
