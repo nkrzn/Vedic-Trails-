@@ -31,19 +31,14 @@
   dialog.setAttribute('aria-modal', 'true');
   dialog.setAttribute('aria-label', 'Reserve your journey');
 
-  // Read saved sankalpa
-  let sankalpaTxt = '';
-  try {
-    const saved = JSON.parse(localStorage.getItem('sankalpa_' + tourId) || 'null');
-    if (saved) sankalpaTxt = saved.label || '';
-  } catch(e) {}
-
-  const sankalpaBadge = sankalpaTxt
-    ? `<div class="booking-dialog-sankalpa show" id="dialogSankalpaBadge">
+  // The intention chosen on the page, read each time it is needed: the guest may choose it after the page has loaded
+  const sankalpaNow = () => {
+    try { return (JSON.parse(localStorage.getItem('sankalpa_' + tourId) || 'null') || {}).label || ''; } catch (e) { return ''; }
+  };
+  const sankalpaBadge = `<div class="booking-dialog-sankalpa" id="dialogSankalpaBadge">
         <span class="booking-dialog-sankalpa-icon">ॐ</span>
-        <span>Your sankalpa: <em>"${sankalpaTxt}"</em> — will be offered at the morning aarti.</span>
-       </div>`
-    : `<div class="booking-dialog-sankalpa" id="dialogSankalpaBadge"></div>`;
+        <span>Your sankalpa: <em id="dialogSankalpaText"></em>. We will share it with your guide.</span>
+       </div>`;
 
   dialog.innerHTML = `
     <button class="booking-dialog-close" id="bookingDialogClose" aria-label="Close">✕</button>
@@ -146,6 +141,10 @@
 
   // ── Open / Close ──────────────────────────────────────────
   function openDialog() {
+    const intention = sankalpaNow();
+    document.getElementById('dialogSankalpaText').textContent = `"${intention}"`;
+    document.getElementById('dialogSankalpaBadge').classList.toggle('show', !!intention);
+    refreshWA();
     overlay.classList.add('open');
     dialog.classList.add('open');
     document.body.style.overflow = 'hidden';
@@ -176,7 +175,7 @@
     const month = document.getElementById('bf-month')?.value || 'Flexible';
     const pax   = document.getElementById('bf-pax')?.value   || '2';
     const notes = document.getElementById('bf-notes')?.value || '';
-    const sankalpa = sankalpaTxt ? `\nSankalpa: "${sankalpaTxt}"` : '';
+    const sankalpa = sankalpaNow() ? `\nSankalpa: "${sankalpaNow()}"` : '';
 
     const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}${ref ? `\nReference: ${ref}` : ''}\n\nPlease contact me to confirm.`;
     return encodeURIComponent(msg);
@@ -210,7 +209,7 @@
       pax:   document.getElementById('bf-pax')?.value,
       hotels: level()?.value,
       notes: document.getElementById('bf-notes')?.value,
-      sankalpa: sankalpaTxt,
+      sankalpa: sankalpaNow(),
       ts: Date.now()
     }));
 
