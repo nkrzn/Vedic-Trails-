@@ -46,3 +46,13 @@ html, body { padding-top:0; }
 .booking:has(.levels) .booking-divider { margin:.9rem 0 1.1rem; }
 .booking:has(.levels) .booking-trust { order:1; }
 .booking:has(.levels) .booking-facts { order:2; margin:1.4rem 0 0; }
+
+/* Floating WhatsApp button on phones; booking.js adds it. Below the menu (1001) and the booking form (200) */
+.wa-float { display:none; }
+@media (max-width:900px) {
+  .wa-float { position:fixed; right:calc(1.1rem + env(safe-area-inset-right)); bottom:calc(1.1rem + env(safe-area-inset-bottom)); z-index:60; width:56px; height:56px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; background:#25D366; color:#fff; text-decoration:none; box-shadow:0 4px 16px rgba(15,31,58,.25); transition:opacity .25s ease, visibility .25s; }
+  .wa-float.aside { opacity:0; visibility:hidden; }
+  .wa-float:focus-visible { outline:2px solid #1C2845; outline-offset:3px; }
+}
+@media (prefers-reduced-motion:reduce) { .wa-float { transition:none; } }
