@@ -9,7 +9,10 @@
                 || document.querySelector('h1')?.innerText?.replace(/\s+/g, ' ').trim()
                 || 'this journey';
   const enquiry  = document.body.hasAttribute('data-enquiry'); // price on request
-  const tourPrice = enquiry ? '' : document.querySelector('.booking-price')?.textContent?.trim() || '';
+  const levels   = [...document.querySelectorAll('.levels input')]; // Premium and Classic hotels, where a yatra has both
+  const level    = () => levels.find(l => l.checked);
+  const cardPrice = enquiry ? '' : document.querySelector('.booking-price')?.textContent?.trim() || '';
+  const askPrice = () => level() ? level().dataset.price.replace(/^On request$/, '') : cardPrice;
 
   // ── Inject dialog HTML ────────────────────────────────────
   // Inject minimal style to control SVG sizes in dialog
@@ -81,6 +84,10 @@
             <option>16+ (group)</option>
           </select>
         </div>
+        ${levels.length ? `<div class="booking-field full">
+          <label>Hotels</label>
+          <select id="bf-level">${levels.map(l => `<option value="${l.value}"${l.checked ? ' selected' : ''}>${l.value}, ${l.closest('.level').querySelector('.level-text').textContent} (${l.dataset.price}${/₹/.test(l.dataset.price) ? ' per person' : ''})</option>`).join('')}</select>
+        </div>` : ''}
         <div class="booking-field full">
           <label>Anything we should know</label>
           <textarea id="bf-notes" placeholder="Dietary requirements, mobility considerations, special dates, or any questions…"></textarea>
@@ -119,6 +126,11 @@
   menus.src = '/menu.js';
   document.body.appendChild(menus);
 
+  // The choice on the page and the choice in the form are one choice
+  const levelSelect = document.getElementById('bf-level');
+  levels.forEach(l => l.addEventListener('change', () => { levelSelect.value = l.value; levelSelect.dispatchEvent(new Event('change')); refreshWA(); }));
+  levelSelect?.addEventListener('input', () => { levels.forEach(l => { l.checked = l.value === levelSelect.value; }); });
+
   // ── Open / Close ──────────────────────────────────────────
   function openDialog() {
     overlay.classList.add('open');
@@ -153,16 +165,15 @@
     const notes = document.getElementById('bf-notes')?.value || '';
     const sankalpa = sankalpaTxt ? `\nSankalpa: "${sankalpaTxt}"` : '';
 
-    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${tourPrice ? ` (${tourPrice})` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}\n\nPlease contact me to confirm.`;
+    const msg = `Hello Vedic Trails 🙏\n\n${enquiry ? "I'd like a quote for" : "I'd like to reserve"}: *${tourName}*${askPrice() ? ` (${askPrice()} per person)` : ''}${level() ? `\nHotels: ${level().value}` : ''}\n\nName: ${name}\nPhone: ${phone}\nTravel: ${month}\nGroup: ${pax}${sankalpa}${notes ? `\nNotes: ${notes}` : ''}\n\nPlease contact me to confirm.`;
     return encodeURIComponent(msg);
   }
 
-  ['bf-name','bf-phone','bf-month','bf-pax','bf-notes'].forEach(id => {
-    document.getElementById(id)?.addEventListener('input', () => {
-      const wa = document.getElementById('bookingWA');
-      if (wa) wa.href = `https://wa.me/919920120186?text=${buildWAMessage()}`;
-    });
-  });
+  function refreshWA() {
+    const wa = document.getElementById('bookingWA');
+    if (wa) wa.href = `https://wa.me/919920120186?text=${buildWAMessage()}`;
+  }
+  ['bf-name','bf-phone','bf-month','bf-pax','bf-level','bf-notes'].forEach(id => document.getElementById(id)?.addEventListener('input', refreshWA));
 
   // ── Submit ────────────────────────────────────────────────
   document.getElementById('bookingSubmit').addEventListener('click', () => {
@@ -184,6 +195,7 @@
       name, phone,
       month: document.getElementById('bf-month')?.value,
       pax:   document.getElementById('bf-pax')?.value,
+      hotels: level()?.value,
       notes: document.getElementById('bf-notes')?.value,
       sankalpa: sankalpaTxt,
       ts: Date.now()
