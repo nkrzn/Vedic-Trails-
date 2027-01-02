@@ -52,3 +52,6 @@
 .vt-consent a { color:inherit; }
 
 .pg-hero h1 { text-wrap:balance; }
+/* Booking box: says what is missing */
+.booking-dialog p.booking-error { margin: 0 0 1rem; color: #A8312A; font-size: 1rem; }
+.booking-dialog p.booking-error[hidden] { display: none; }

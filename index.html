@@ -1343,7 +1343,8 @@
   /* RESPONSIVE */
   @media (max-width: 1024px) {
     .hero-layout { grid-template-columns: 1fr; gap: 3rem; }
-    .hero-visual { max-width: 500px; margin: 0 auto; }
+    .hero-visual { width: 100%; max-width: 500px; margin: 0 auto; }
+    .hero-img-main .hero-img-overlay { justify-content: flex-start; padding-top: 16%; } /* clear of the small photo */
     .journeys-grid { grid-template-columns: repeat(2, 1fr); }
     .tours-grid { grid-template-columns: repeat(2, 1fr); }
     .why-grid { grid-template-columns: repeat(2, 1fr); }
