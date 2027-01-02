@@ -100,6 +100,7 @@
 
       <div class="booking-dialog-divider"></div>
 
+      <p class="booking-error" id="bookingError" role="alert" hidden>Please add your name and a phone number.</p>
       <button class="booking-dialog-submit" id="bookingSubmit">${enquiry ? 'Send request' : 'Send reservation request'}</button>
       <div class="booking-dialog-actions">
         <a href="https://wa.me/919920120186" class="booking-dialog-whatsapp" id="bookingWA" target="_blank" rel="noopener">
@@ -214,8 +215,13 @@
     if (!name || !callable) {
       document.getElementById('bf-name').style.borderColor = name ? '' : '#A8312A';
       document.getElementById('bf-phone').style.borderColor = callable ? '' : '#A8312A';
+      document.getElementById('bookingError').hidden = false;
+      document.getElementById(name ? 'bf-phone' : 'bf-name').focus();
       return;
     }
+
+    document.getElementById('bookingError').hidden = true;
+    ['bf-name', 'bf-phone'].forEach(id => { document.getElementById(id).style.borderColor = ''; });
 
     // Generate a reference number
     const ref = 'VT-' + Date.now().toString(36).toUpperCase().slice(-6);
