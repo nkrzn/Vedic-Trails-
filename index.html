@@ -1294,24 +1294,6 @@
   }
 
   /* ========== FOOTER ========== */
-  footer { background: var(--navy-deep); color: rgba(247, 241, 229, 0.78); padding: 5.5rem 3rem 2.5rem; font-family: var(--display); font-variant-numeric: lining-nums; }
-  .footer-inner, .footer-bottom { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; column-gap: 4rem; }
-  .footer-inner { align-items: start; padding-bottom: 3.5rem; border-bottom: 1px solid rgba(184, 146, 74, 0.22); }
-  .footer-brand-title { font-family: var(--display); font-size: 2.1rem; font-weight: 500; line-height: 2.1rem; color: var(--cream); margin-bottom: 1.1rem; }
-  .footer-brand-tag { font-family: var(--display); font-style: italic; font-size: 1.3rem; line-height: 1.4; color: var(--gold-light); margin-bottom: 1rem; }
-  .footer-brand-text { font-size: 1.14rem; line-height: 1.6; color: rgba(247, 241, 229, 0.72); max-width: 23rem; }
-  .footer-social { margin-top: 1.8rem; display: flex; gap: 0.8rem; }
-  .footer-social a { width: 40px; height: 40px; border: 1px solid rgba(184, 146, 74, 0.4); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gold-light); transition: all 0.3s var(--ease); }
-  .footer-social a:hover { background: var(--gold); color: var(--navy-deep); border-color: var(--gold); }
-  .footer-col h4 { font-family: var(--display); font-size: 1.4rem; font-weight: 500; line-height: 2.1rem; color: var(--gold-light); margin-bottom: 1.1rem; }
-  .footer-col ul { list-style: none; margin: 0; padding: 0; }
-  .footer-col li { margin: 0 0 0.55rem; }
-  .footer-col a { display: inline-block; font-size: 1.16rem; line-height: 1.6; color: rgba(247, 241, 229, 0.78); text-decoration: none; transition: color 0.3s var(--ease); }
-  .footer-col a:hover, .footer-bottom a:hover { color: var(--gold-light); }
-  .footer-bottom { padding-top: 1.6rem; font-size: 1.05rem; line-height: 1.6; color: rgba(247, 241, 229, 0.6); }
-  .footer-legal { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 0.3rem 2rem; }
-  .footer-bottom a { color: rgba(247, 241, 229, 0.78); text-decoration: none; transition: color 0.3s var(--ease); }
-  footer a:focus-visible { outline: 1px solid var(--gold-light); outline-offset: 4px; }
 
   /* WhatsApp float */
   .whatsapp-float {
@@ -1366,9 +1348,6 @@
     .tours-grid { grid-template-columns: repeat(2, 1fr); }
     .why-grid { grid-template-columns: repeat(2, 1fr); }
     .testimonials-grid { grid-template-columns: 1fr; }
-    .footer-inner { grid-template-columns: 1.3fr 1fr; gap: 3rem; }
-    .footer-bottom { grid-template-columns: 1fr; row-gap: 0.8rem; }
-    .footer-legal { grid-column: 1; }
   }
   @media (max-width: 768px) {
     .hero { padding: 7rem 1.2rem 3rem; }
@@ -1379,9 +1358,6 @@
     .why-grid { grid-template-columns: 1fr; gap: 2rem; }
     .calendar-header { padding: 0 1.2rem; }
     .calendar-scroll { padding: 1rem 1.2rem 2rem; }
-    .footer-inner { grid-template-columns: 1fr 1fr; gap: 2.5rem 1.5rem; }
-    .footer-inner > :first-child, .footer-col:last-child { grid-column: 1 / -1; }
-    footer { padding: 4rem 1.5rem 6rem; }
     .featured-header { flex-direction: column; align-items: flex-start; }
   }
 
@@ -1438,6 +1414,7 @@
 <style id="vt-brand">.vt-logo-mark{display:block;width:34px;height:34px}#vt-nav.over-dark .vt-logo-text{color:#FBF6EC}#vt-nav.over-dark .vt-en{color:rgba(251,246,236,.92)}#vt-nav.over-dark .vt-sk{color:rgba(230,199,122,.85)}#vt-nav.over-dark .vt-nav-item:hover .vt-en{color:#E6C77A}#vt-nav.over-dark .vt-menu-btn span{background:#FBF6EC}#vt-nav.over-dark{text-shadow:0 1px 12px rgba(0,0,0,.35)}.immersive .imm-plate-num{display:none}</style>
 <link rel="icon" type="image/svg+xml" href="/brand/vedic-trails-mark.svg" />
 <script defer src="/analytics.js"></script>
+<link rel="stylesheet" href="/footer.css">
 </head>
 <body>
 
@@ -4539,7 +4516,7 @@
       <span style="width: 30px; height: 1px; background: var(--gold);"></span>
     </div>
     <h2 class="concierge-title">Tell us what <em>you're seeking</em></h2>
-    <p class="concierge-sub">A real concierge will reach out — usually within an hour.</p>
+    <p class="concierge-sub">A real concierge will reach out — usually within one working day.</p>
 
     <div class="concierge-actions">
       <a href="https://wa.me/919920120186" class="btn-whatsapp">
@@ -4562,34 +4539,14 @@
 </section>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
+<footer class="vt-footer">
+  <div class="vt-footer-in">
     <div>
-      <h3 class="footer-brand-title">Vedic Trails</h3>
-      <p class="footer-brand-tag">Bharat. Walked with intention.</p>
-      <p class="footer-brand-text">India's premium sacred travel brand. Curated temple journeys, pilgrimages, and sacred circuits — designed for those who travel to arrive.</p>
-      <div class="footer-social">
-        <a href="#" aria-label="Instagram">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <rect x="2" y="2" width="20" height="20" rx="5"/>
-            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01"/>
-          </svg>
-        </a>
-        <a href="#" aria-label="Facebook">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
-          </svg>
-        </a>
-        <a href="#" aria-label="YouTube">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z"/>
-            <path d="M9.75 15.02l5.75-3.27-5.75-3.27v6.54z" fill="currentColor"/>
-          </svg>
-        </a>
-      </div>
+      <div class="vt-footer-name">Vedic Trails</div>
+      <p class="vt-footer-tag">Bharat. Walked with intention.</p>
+      <p class="vt-footer-text">India's premium sacred travel brand. Curated temple journeys, pilgrimages, and sacred circuits — designed for those who travel to arrive.</p>
     </div>
-
-    <div class="footer-col">
+    <div>
       <h4>Yatras</h4>
       <ul>
         <li><a href="tour-char-dham.html">Char Dham Yatra</a></li>
@@ -4600,8 +4557,7 @@
         <li><a href="journeys.html">All Yatras</a></li>
       </ul>
     </div>
-
-    <div class="footer-col">
+    <div>
       <h4>Discover</h4>
       <ul>
         <li><a href="calendar.html">Sacred Calendar</a></li>
@@ -4610,22 +4566,23 @@
         <li><a href="faq.html">FAQs</a></li>
       </ul>
     </div>
-
-    <div class="footer-col">
+    <div>
       <h4>Contact</h4>
       <ul>
         <li><a href="about.html">About Us</a></li>
         <li><a href="/#concierge">Concierge</a></li>
         <li><a href="mailto:concierge@vedictrails.com">concierge@vedictrails.com</a></li>
         <li><a href="tel:+912268818888">022 6881 8888</a></li>
-        <li><a href="https://wa.me/919920120186">WhatsApp</a></li>
+        <li><a href="https://wa.me/919920120186" target="_blank" rel="noopener">WhatsApp</a></li>
       </ul>
     </div>
   </div>
-
-  <div class="footer-bottom">
-    <span>© 2026 Vedic Hospitality &amp; Travel Private Limited</span>
-    <span class="footer-legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund-policy.html">Cancellation &amp; Refunds</a></span>
+  <div class="vt-footer-end">
+    <div>© 2026 Vedic Hospitality &amp; Travel Private Limited</div>
+    <div class="vt-footer-legal">
+      <div class="vt-footer-links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund-policy.html">Cancellation &amp; Refunds</a></div>
+      <p>CIN U52291MH2026PTC473006. A-2, Floor 1, York House, Colaba, Mumbai, Maharashtra, India</p>
+    </div>
   </div>
 </footer>
 
