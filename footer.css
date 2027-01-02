@@ -30,3 +30,6 @@
   .vt-footer-in > :first-child, .vt-footer-in > :last-child { grid-column:1 / -1; }
   .vt-footer-legal p { padding-right:0; }
 }
+
+/* The closed phone menu waits off screen; its shadow must not show on the page */
+#vt-mobile-menu:not(.open) { box-shadow:none; }
